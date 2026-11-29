@@ -113,8 +113,7 @@ var DATA = [
     lat:-37.80, lng:144.97,
     sources:[
       {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/new-jamie-foxx-action-film-locks-in-victoria/"},
-      {name:"IF Magazine", url:"https://if.com.au/stan-reboots-mcleods-daughters-orders-slander-stuck-up-stupid/"},
-      {name:"Premier of Victoria", url:"https://www.premier.vic.gov.au/labor-locks-jamie-foxxs-new-action-film"}
+      {name:"IF Magazine", url:"https://if.com.au/stan-reboots-mcleods-daughters-orders-slander-stuck-up-stupid/"}
     ],
     checked:"2026-11-25"
   },

@@ -119,7 +119,11 @@ const listHTML = DATA.map((d, i) => '<li data-status="' + d.status + '"' + (sing
   + '<div class="note">' + esc(d.note) + '</div>' + srcHTML(d) + '</li>').join('\n');
 const faqHTML = faq.map(([q, a]) => '<details><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join('\n');
 
-const typeOf = (d) => /series/i.test(d.kind) ? 'TVSeries' : /feature|film/i.test(d.kind) ? 'Movie' : 'CreativeWork';
+/* 30 Nov 2026 (Ahrefs: Google rich results errors on this page): a list holding Movie items is read as a film carousel,
+   which needs a poster image and an address on this site for every film. These are productions still shooting, with no
+   poster, so a film goes in as CreativeWork marked as a movie (additionalType), and the list carries no carousel errors. */
+const typeOf = (d) => /series/i.test(d.kind) ? 'TVSeries' : 'CreativeWork';
+const extraOf = (d) => (!/series/i.test(d.kind) && /feature|film/i.test(d.kind)) ? { additionalType: 'https://schema.org/Movie' } : {};
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -130,10 +134,19 @@ const ld = {
       author: { '@type': 'Person', name: 'Ande Schurr', jobTitle: 'Production sound mixer', url: 'https://schurrsound.com/about' } },
     { '@type': 'ItemList', name: 'Productions shooting or in pre-production', numberOfItems: n,
       itemListElement: DATA.map((d, i) => ({ '@type': 'ListItem', position: i + 1, item: {
-        '@type': typeOf(d), name: d.title, description: d.note + (single(d) ? ' One public source so far.' : ''),
+        '@type': typeOf(d), ...extraOf(d), name: d.title, description: d.note + (single(d) ? ' One public source so far.' : ''),
         locationCreated: { '@type': 'Place', name: place(d) },
         creativeWorkStatus: LABELS[d.status], citation: d.sources.map((x) => x.url) } })) },
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    /* 30 Nov 2026 (Ahrefs, AI Discoverability: an article page without Article markup): who keeps the map, since when,
+       and the date of the latest check, in a form search engines and AI answers read. First published 24 July 2026. */
+    { '@type': 'Article', '@id': 'https://schurrsound.com/whats-shooting#article',
+      headline: "What's shooting in Australia, New Zealand and Southeast Asia",
+      description: plural(n, 'film and television production') + ' shooting or in pre-production, each linked to its public sources. Checked every week.',
+      author: { '@type': 'Person', '@id': 'https://schurrsound.com/#ande', name: 'Ande Schurr', url: 'https://schurrsound.com/about' },
+      publisher: { '@type': 'Organization', '@id': 'https://schurrsound.com/#org', name: 'Schurr Sound', logo: { '@type': 'ImageObject', url: 'https://schurrsound.com/icon-512.png' } },
+      datePublished: '2026-07-24T00:00:00+08:00', dateModified: UPDATED_ISO + 'T00:00:00+08:00',
+      mainEntityOfPage: { '@id': 'https://schurrsound.com/whats-shooting' }, image: 'https://schurrsound.com/wild-track/og-wild-track.png', inLanguage: 'en' },
   ],
 };
 const ldHTML = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>';
