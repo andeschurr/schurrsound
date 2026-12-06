@@ -911,7 +911,7 @@ body.hx main a:focus-visible,body.hx header a:focus-visible,body.hx section a:fo
 .hx-titles{list-style:none;margin-top:10px}
 .hx-titles a{display:grid;grid-template-columns:1fr;row-gap:8px;padding:clamp(20px,2.8vw,36px) 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
 .hx-titles li:last-child a{border-bottom:1px solid var(--line)}
-.hx-titles .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(40px,7.4vw,112px);line-height:.96;letter-spacing:-.015em;color:var(--green)}
+.hx-titles .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(40px,4.2vw,60px);line-height:.96;letter-spacing:-.015em;color:var(--green)} /* desktop cap cut from 112px to 60px, 6 Dec 2026 (Ande: the hero size carried on into the credits); phones unchanged at 40px */
 .hx-titles .m{font-size:15px;color:#6f6a58}
 .hx-titles .r{font-size:clamp(17px,1.5vw,21px);line-height:1.45;max-width:56ch}
 .hx-titles .r strong{color:#7a6629;font-weight:600}
