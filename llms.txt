@@ -87,7 +87,7 @@ package is airline-checkable and travels as luggage.
 - [Dry hire](https://schurrsound.com/dry-hire): the equipment package for hire from Singapore
 - [Press](https://schurrsound.com/press): interviews, podcasts and features
 - [Field Notes](https://schurrsound.com/notes/): practical writing on permits, wireless RF licensing, budgets and problems solved on location
-- [Radio mics in Singapore: what a visiting crew needs to know](https://schurrsound.com/notes/radio-mics-singapore): the wireless microphone bands and power limits IMDA allows (470 to 534 and 614 to 698 MHz up to 50 mW, 534 to 614 MHz up to 10 mW, 180 to 200 MHz up to 50 mW), bringing kit through customs, and handling RF conflict on a live job
+- [Radio mics in Singapore: what a visiting crew needs to know](https://schurrsound.com/notes/radio-mics-singapore): the wireless microphone bands and power limits IMDA allows (470 to 534 and 614 to 698 MHz up to 50 mW, 534 to 614 MHz up to 10 mW; checked 6 Dec 2026 against IMDA TS SRD Sep 2023 and S 588/2023), bringing kit through customs, and handling RF conflict on a live job
 - [Recording clean dialogue beside a waterfall](https://schurrsound.com/notes/dialogue-beside-a-waterfall): how a full dialogue scene was recorded metres from a waterfall on "Lord of the Flies"
 - [The Stages](https://schurrsound.com/notes/the-stages): a series on the film studios of Asia-Pacific, visited in person
 - [Shooting in Johor: Iskandar Malaysia Studios](https://schurrsound.com/notes/johor): stages, water tanks, post facilities and how to get there from Singapore
