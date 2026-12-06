@@ -140,7 +140,7 @@ var DATA = [
       {name:"South Australian Film Corporation", url:"https://www.safilm.com.au/latest-news/cameras-roll-in-south-australia-on-abcs-new-drama-series-rural-crime-unit/"},
       {name:"ABC", url:"https://www.abc.net.au/about/media-centre/publicity-media-room/rcu-media-alert/107318090"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Pilli Sisters PI", kind:"Series · ABC",
@@ -153,7 +153,7 @@ var DATA = [
       {name:"Screenwest", url:"https://www.screenwest.com.au/news/cameras-rolling-on-western-australian-made-crime-series-pilli-sisters-pi/"},
       {name:"IF Magazine", url:"https://if.com.au/abc-announces-new-wa-set-crime-series-pilli-sisters-pi-from-tasma-walton/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Billie Walker", kind:"Series · Netflix",
@@ -164,7 +164,7 @@ var DATA = [
     lat:-33.86, lng:151.20,
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/hoodlum-takes-sydney-back-to-1940s-as-production-commences-on-billie-walker-for-netflix/"},
-      {name:"Variety Australia", url:"https://au.variety.com/?p=43057"},
+      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/billie-walker-netflix-filming-43057/"},
       {name:"TV Blackbox", url:"https://tvblackbox.com.au/page/2026/12/01/netflix-begins-filming-australian-crime-drama-billie-walker/"}
     ],
     checked:"2026-12-06"
@@ -179,6 +179,19 @@ var DATA = [
     sources:[
       {name:"TV Central", url:"https://www.tvcentral.com.au/free-to-air/abc-news/abc-2027-upfront-john-bailey-enemy-within/"},
       {name:"FilmInk", url:"https://www.filmink.com.au/public-notice/abc-announces-thrilling-new-drama-series-john-bailey-the-enemy-within/"}
+    ],
+    checked:"2026-12-06"
+  },
+  {
+    title:"Bound", kind:"Feature · Continuance Pictures",
+    city:"Gold Coast", country:"Australia", region:"ANZ",
+    service:"",
+    status:"shooting",
+    note:"Slasher feature about two South Korean brothers whose road trip through rural Australia takes a sinister turn, directed by Eddy Bell with Radha Mitchell, Angus Sampson, Park Eun-seok and Choi Minyeong, and the first official feature under the Australia and Korea co-production agreement. Variety Australia reported on 3 December 2026 that it had begun filming on the Gold Coast, as did the federal Minister for the Arts. No wrap date published.",
+    lat:-28.02, lng:153.40,
+    sources:[
+      {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/bound-australia-korea-co-production-43185/"},
+      {name:"Minister for the Arts", url:"https://minister.infrastructure.gov.au/burke/media-release/australiakorea-co-production-unites-fright-audiences"}
     ],
     checked:"2026-12-06"
   },
@@ -235,20 +248,6 @@ var DATA = [
     checked:"2026-12-06"
   },
   {
-    title:"Queenstown", kind:"Series · Netflix",
-    city:"Queenstown", country:"New Zealand", region:"ANZ",
-    service:"",
-    status:"shooting",
-    note:"Eight-part drama set in Queenstown's luxury ski scene, with Rufus Sewell and Frances O'Connor, made by Silent Firework and Runaway Unicorn. Netflix's first series commissioned and shot in New Zealand. Production began in July 2026, when the Otago Daily Times reported it would film in the resort over six months, with about 450 cast and crew jobs to Christmas. No wrap date published.",
-    lat:-45.03, lng:168.66,
-    sources:[
-      {name:"Netflix Tudum", url:"https://www.netflix.com/tudum/articles/queenstown-series-plot-news"},
-      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/production-begins-on-new-netflix-series-queenstown-38644/"},
-      {name:"Otago Daily Times", url:"https://www.odt.co.nz/regions/queenstown/netflix-shoot-new-drama-queenstown-resort"}
-    ],
-    checked:"2026-11-30"
-  },
-  {
     title:"Chan", kind:"Series · Kevin & Co",
     city:"Auckland", country:"New Zealand", region:"ANZ",
     service:"",
@@ -270,7 +269,7 @@ var DATA = [
     sources:[
       {name:"Screen Daily", url:"https://www.screendaily.com/news/pendekar-warrior-starring-the-raids-iko-uwais-begins-malaysia-shoot/5222243.article"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"The Day We Start Again", kind:"Feature · Lomo Pictures",
@@ -296,17 +295,31 @@ var DATA = [
       {name:"Deadline (via Yahoo)", url:"https://www.yahoo.com/entertainment/tv/articles/jun-che-sean-kaufman-fala-161500524.html"},
       {name:"The A.V. Club", url:"https://www.avclub.com/wong-kar-wai-hiro-murai-teaming-up-fx-pilot-havana-rose-liu"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Mantan Jadi Setan", kind:"Feature · Drias Production",
     city:"Jakarta", country:"Indonesia", region:"ASEAN",
     service:"",
     status:"prep",
-    note:"Indonesian comedy feature directed by Bambang Drias for Drias Production, with a Malaysian investor as executive producer. detikPop reported on 19 October 2026 that the shoot was scheduled to take place in Jakarta in December 2026. No start confirmed yet, and no wrap date published.",
+    note:"Indonesian horror comedy feature directed by Bambang Drias for Drias Production, with a Malaysian investor as executive producer. Kumparan and detikPop reported on 18 and 19 October 2026 that the shoot was scheduled to take place in Jakarta in December 2026. No start confirmed yet, and no wrap date published.",
     lat:-6.21, lng:106.85,
     sources:[
-      {name:"detikPop", url:"https://www.detik.com/pop/movie/d-8714176/bikin-penasaran-mantan-jadi-setan-bakal-syuting-desember-2026/amp"}
+      {name:"detikPop", url:"https://www.detik.com/pop/movie/d-8714176/bikin-penasaran-mantan-jadi-setan-bakal-syuting-desember-2026/amp"},
+      {name:"Kumparan", url:"https://kumparan.com/kumparanhits/sudah-putus-malah-dihantui-mantan-dalam-film-mantan-jadi-setan-28ONA3I18dc"}
+    ],
+    checked:"2026-12-06"
+  },
+  {
+    title:"Red Earth (Đất Đỏ)", kind:"Feature",
+    city:"Ho Chi Minh City", country:"Vietnam", region:"ASEAN",
+    service:"",
+    status:"shooting",
+    note:"Feature about the Vietnamese heroine Võ Thị Sáu, directed by Lê Văn Kiệt and due for release in 2027. Tiền Phong reported on 19 November 2026 that filming had begun, with a launch ceremony in Ho Chi Minh City on 17 November; the shooting locations have not been published. No wrap date published.",
+    lat:10.78, lng:106.70,
+    sources:[
+      {name:"Tiền Phong", url:"https://tienphong.vn/da-tim-duoc-dien-vien-dong-vai-anh-hung-vo-thi-sau-post1895780.tpo"},
+      {name:"Tuổi Trẻ", url:"https://tuoitre.vn/dat-do-mang-anh-hung-vo-thi-sau-tro-lai-man-anh-rong-sau-30-nam-20260413101220623.htm"}
     ],
     checked:"2026-12-06"
   }
