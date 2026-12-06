@@ -1682,6 +1682,11 @@ html{scroll-padding-top:84px}
 .tx-up a:hover{color:var(--green);border-bottom-color:var(--gold)}
 /* the five kinds of day carry their dot wherever they are listed */
 .hx-rows a[class*="kd-"] .t::before{content:"";display:inline-block;width:.3em;height:.3em;border-radius:50%;background:var(--kd);margin-right:.3em;vertical-align:.16em}
+/* The marathon story under Live broadcast on the home list (Ande, 6 Dec 19:52): one of the five, not a sixth */
+.hx-rows .hx-sub a{padding-top:14px;padding-bottom:16px;padding-left:clamp(20px,3.2vw,44px);border-top-style:dashed}
+.hx-rows .hx-sub .t{font-size:clamp(21px,2.2vw,30px)}
+.hx-rows .hx-sub .d{font-size:clamp(15.5px,1.25vw,18px)}
+@media(min-width:900px){.hx-rows .hx-sub a{padding-top:18px;padding-bottom:20px;padding-left:0}.hx-rows .hx-sub .t{padding-left:30px}}
 /* the menu: Difficult locations first, with its wave, quieter than the map's pill */
 .nav-links li.nav-loc a{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--green)}
 .nav-links li.nav-loc .ti{width:20px;height:20px}
