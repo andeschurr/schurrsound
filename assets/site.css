@@ -875,7 +875,7 @@ body.map nav .series-list a{color:var(--map-ink)}
 body.hx{--hx-pad:clamp(20px,5.2vw,76px);--hx-serif:'Cormorant Garamond',Georgia,serif;--hx-v:clamp(56px,8.4vw,128px)}
 .hx-wrap{max-width:1360px;margin:0 auto;padding-left:var(--hx-pad);padding-right:var(--hx-pad)}
 .hx h2{font-family:var(--hx-serif);font-weight:500;font-size:clamp(34px,5vw,72px);line-height:1.02;letter-spacing:-.012em;margin:0;text-wrap:balance}
-.hx h2.hx-small-h{font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px}
+.hx h2.hx-small-h{font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px;max-width:none;text-wrap:wrap}
 body.hx .btn{padding:16px 26px;font-size:16px;letter-spacing:.02em}
 body.hx main a:focus-visible,body.hx header a:focus-visible,body.hx section a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hx-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
@@ -1860,3 +1860,11 @@ body.map .stage-off:hover{color:var(--green)}
 @media(min-width:961px) and (max-width:1099px){.nav-links li.nav-live{display:none}}
 @media(min-width:1200px) and (max-width:1365px){nav .nav-links{gap:17px}nav .wordmark{letter-spacing:.22em}}
 @media(min-width:1200px) and (max-width:1239px){nav .nav-links{gap:14px}}
+
+/* The Wild Track issue 02: three notes */
+.hx-sec .ep-notes h2.ep-notes-h{font-family:var(--hx-sans,Inter,sans-serif);font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px;max-width:none;text-wrap:wrap}
+.ep-notes .hx-say:first-of-type{margin-top:clamp(16px,2vw,24px)}
+.ep-fig{margin:clamp(20px,3vw,32px) 0 0;max-width:420px}
+.ep-fig img{display:block;width:100%;height:auto;border-radius:2px}
+.ep-fig figcaption{font-size:15px;color:#5a574d;margin-top:8px}
+.ep-new{margin-top:clamp(36px,5vw,56px)}
