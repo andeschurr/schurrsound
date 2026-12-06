@@ -1685,6 +1685,8 @@ html{scroll-padding-top:84px}
 /* The marathon story under Live broadcast on the home list (Ande, 6 Dec 19:52): one of the five, not a sixth */
 .hx-rows .hx-sub a{padding-top:14px;padding-bottom:16px;padding-left:clamp(20px,3.2vw,44px);border-top-style:dashed}
 .hx-rows .hx-sub .t{font-size:clamp(21px,2.2vw,30px)}
+.hx-also{margin:18px 0 0;font-size:clamp(16px,1.3vw,18px);line-height:1.55;color:#4a4840}
+.hx-also a{color:var(--green);font-weight:600}
 .hx-rows .hx-sub .d{font-size:clamp(15.5px,1.25vw,18px)}
 @media(min-width:900px){.hx-rows .hx-sub a{padding-top:18px;padding-bottom:20px;padding-left:0}.hx-rows .hx-sub .t{padding-left:30px}}
 /* the menu: Difficult locations first, with its wave, quieter than the map's pill */
