@@ -1398,7 +1398,7 @@ html.lb-on{overflow:hidden}
 .sgm-range .lab{font-size:14px;color:#c9c3ae}
 .sgm-range .bar{position:relative;height:10px;background:rgba(239,233,214,.12);border-radius:5px;overflow:hidden}
 .sgm-range .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
-.sgm-range .r-before .bar i{width:27%;background:#c4553f}
+.sgm-range .r-before .bar i{width:18%;background:#c4553f}
 .sgm-range .r-after .bar i{width:94%;background:linear-gradient(90deg,#dcbd5e 85%,rgba(220,189,94,.35))}
 .sgm-range .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1;color:#fff;text-align:right;white-space:nowrap}
 @media(max-width:520px){.sgm-range .r{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.sgm-range .lab{grid-column:1 / -1}}
