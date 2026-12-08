@@ -1852,17 +1852,16 @@ body.map .stage-off:hover{color:var(--green)}
 .cr-acc-t .y{font-size:13px}
 @media(min-width:900px){.cr-acc-l{width:46px;height:84px}.cr-acc-t .k{font-size:13px}.cr-acc-t .n{font-size:40px;margin:6px 0 4px}.cr-acc-t .y{font-size:14px}}
 
-/* Singapore page, Driven to Greatness (25 Nov 2026): the team photo beside Ande's phone clip and a
-   coming-soon card whose five start lights come on and go out (site.js), then the list beside the
-   timecode kit. On wide screens the photo fills the height of the two frames beside it. */
+/* Singapore page, Driven to Greatness (25 Nov 2026; phone clip out 8 Dec): the team photo beside the
+   episode player, then the list beside the timecode kit. On wide screens the two sit side by side,
+   both 16:9, so their captions start on one line. The start-lights card (site.js) is no longer used. */
 .dtg figure{margin:0}
 .dtg-bento{display:grid;gap:clamp(22px,2.6vw,34px);margin-top:clamp(30px,4vw,56px)}
 .dtg-ph img,.dtg-kit img{display:block;width:100%;height:auto;border-radius:3px;cursor:zoom-in}
 .dtg figcaption{font-size:var(--fs-label);line-height:1.45;color:#6b685c;font-style:italic;margin-top:9px}
 @media(min-width:900px){
-  .dtg-bento{grid-template-columns:minmax(0,62fr) minmax(0,38fr)}
-  .dtg-team{grid-row:span 2;display:flex;flex-direction:column}
-  .dtg-ph{position:relative;flex:1 1 auto;min-height:320px}
+  .dtg-bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .dtg-ph{position:relative;aspect-ratio:16/9}
   .dtg-ph img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 }
 .dtg-frame{position:relative;padding-top:56.25%;background:var(--green-deep);border:1px solid rgba(184,161,92,.45);border-radius:3px;overflow:hidden}
