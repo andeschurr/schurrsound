@@ -32,7 +32,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 (function(){
-var UPDATED = "30 November 2026";
+var UPDATED = "6 December 2026";
 
 var DATA = [
   {
@@ -47,7 +47,7 @@ var DATA = [
       {name:"TV Blackbox", url:"https://tvblackbox.com.au/page/2026/10/23/netflix-takes-feral-to-queensland-with-international-star-cast/"},
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/netflixs-feral-queensland-michelle-dockery-jessica-gunning-philippa-northeast-41802/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Deadlocked", kind:"Feature · Amazon MGM Studios",
@@ -61,7 +61,7 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/jamie-foxx-deadlocked-victoria-40945/"},
       {name:"AAP", url:"https://www.illawarramercury.com.au/story/9373058/jamie-foxx-brings-hollywood-action-to-australia/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Lenni", kind:"Series · Apple TV",
@@ -75,21 +75,7 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/toni-collette-apple-tv-lenni-norwegian-format-42266/"},
       {name:"TheWrap", url:"https://www.thewrap.com/creative-content/tv-shows/toni-collette-apple-tv-dark-comedy-lenni/"}
     ],
-    checked:"2026-11-30"
-  },
-  {
-    title:"The Artful Dodger (Season 3)", kind:"Series · Disney+",
-    city:"Sydney", country:"Australia", region:"ANZ",
-    service:"",
-    status:"shooting",
-    note:"Third and final season of the period drama, with Thomas Brodie-Sangster, David Thewlis and Maia Mitchell, joined by Ewen Leslie, Stephen Curry and Broden Kelly, co-produced with Sony Pictures Television's Curio Pictures. Disney+ said on 6 October 2026 that principal photography was underway in Sydney. No wrap date published.",
-    lat:-33.90, lng:151.18,
-    sources:[
-      {name:"Disney+", url:"https://www.disneyplus.com/en-au/explore/articles/the-artful-dodger-season-3-cast"},
-      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/artful-dodger-season-three-stephen-curry-broden-kelly-ewen-leslie-41015/"},
-      {name:"IF Magazine", url:"https://if.com.au/ewen-leslie-stephen-curry-broden-kelly-join-the-artful-dodger/"}
-    ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Bluefly", kind:"Feature · Highland Film Group",
@@ -103,7 +89,7 @@ var DATA = [
       {name:"Screen Daily", url:"https://www.screendaily.com/news/amazon-mgm-studios-buys-major-territories-on-bluefly-with-russell-crowe-priyanka-chopra-jonas/5222267.article"},
       {name:"IF Magazine", url:"https://if.com.au/nimrod-antals-bluefly-sets-course-for-the-gold-coast-with-russell-crowe-priyanka-chopra-jonas/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Slander", kind:"Series · Stan",
@@ -116,7 +102,7 @@ var DATA = [
       {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/new-jamie-foxx-action-film-locks-in-victoria/"},
       {name:"IF Magazine", url:"https://if.com.au/stan-reboots-mcleods-daughters-orders-slander-stuck-up-stupid/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"2 Moons", kind:"Feature · Co-Curious",
@@ -129,7 +115,7 @@ var DATA = [
       {name:"IF Magazine", url:"https://if.com.au/fayssal-bazzi-nicoletta-dimas-nicole-nabout-bask-under-the-glow-of-neil-sharmas-2-moons-in-parramatta/"},
       {name:"Cinema Australia", url:"https://cinemaaustralia.com.au/2026/11/19/neil-sharmas-2-moons-begins-production-in-parramatta/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Plague", kind:"Feature · Dingo Pictures",
@@ -141,7 +127,7 @@ var DATA = [
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/ronnie-minder-rolls-camera-on-apocalyptic-thriller-plague/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Rural Crime Unit", kind:"Series · ABC",
@@ -154,7 +140,7 @@ var DATA = [
       {name:"South Australian Film Corporation", url:"https://www.safilm.com.au/latest-news/cameras-roll-in-south-australia-on-abcs-new-drama-series-rural-crime-unit/"},
       {name:"ABC", url:"https://www.abc.net.au/about/media-centre/publicity-media-room/rcu-media-alert/107318090"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Pilli Sisters PI", kind:"Series · ABC",
@@ -167,7 +153,47 @@ var DATA = [
       {name:"Screenwest", url:"https://www.screenwest.com.au/news/cameras-rolling-on-western-australian-made-crime-series-pilli-sisters-pi/"},
       {name:"IF Magazine", url:"https://if.com.au/abc-announces-new-wa-set-crime-series-pilli-sisters-pi-from-tasma-walton/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
+  },
+  {
+    title:"Billie Walker", kind:"Series · Netflix",
+    city:"Sydney", country:"Australia", region:"ANZ",
+    service:"",
+    status:"shooting",
+    note:"Mystery crime series for Netflix set in 1940s Sydney, based on Tara Moss's novel The War Widow, made by Hoodlum Entertainment and directed by Michael Offer. IF Magazine, Variety Australia and TV Blackbox reported on 1 December 2026 that production had begun across Sydney and greater New South Wales. No wrap date published.",
+    lat:-33.86, lng:151.20,
+    sources:[
+      {name:"IF Magazine", url:"https://if.com.au/hoodlum-takes-sydney-back-to-1940s-as-production-commences-on-billie-walker-for-netflix/"},
+      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/billie-walker-netflix-filming-43057/"},
+      {name:"TV Blackbox", url:"https://tvblackbox.com.au/page/2026/12/01/netflix-begins-filming-australian-crime-drama-billie-walker/"}
+    ],
+    checked:"2026-12-06"
+  },
+  {
+    title:"John Bailey: The Enemy Within", kind:"Series · ABC",
+    city:"Sydney", country:"Australia", region:"ANZ",
+    service:"",
+    status:"shooting",
+    note:"Six-part crime thriller for the ABC from CJZ, with David Lyons as war correspondent John Bailey alongside David Harewood, Yael Stone and Anthony LaPaglia. TV Central reported on 21 October 2026, when the ABC announced its 2027 slate, that it was filming across Sydney. No wrap date published.",
+    lat:-33.88, lng:151.22,
+    sources:[
+      {name:"TV Central", url:"https://www.tvcentral.com.au/free-to-air/abc-news/abc-2027-upfront-john-bailey-enemy-within/"},
+      {name:"FilmInk", url:"https://www.filmink.com.au/public-notice/abc-announces-thrilling-new-drama-series-john-bailey-the-enemy-within/"}
+    ],
+    checked:"2026-12-06"
+  },
+  {
+    title:"Bound", kind:"Feature · Continuance Pictures",
+    city:"Gold Coast", country:"Australia", region:"ANZ",
+    service:"",
+    status:"shooting",
+    note:"Slasher feature about two South Korean brothers whose road trip through rural Australia takes a sinister turn, directed by Eddy Bell with Radha Mitchell, Angus Sampson, Park Eun-seok and Choi Minyeong, and the first official feature under the Australia and Korea co-production agreement. Variety Australia reported on 3 December 2026 that it had begun filming on the Gold Coast, as did the federal Minister for the Arts. No wrap date published.",
+    lat:-28.02, lng:153.40,
+    sources:[
+      {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/bound-australia-korea-co-production-43185/"},
+      {name:"Minister for the Arts", url:"https://minister.infrastructure.gov.au/burke/media-release/australiakorea-co-production-unites-fright-audiences"}
+    ],
+    checked:"2026-12-06"
   },
   {
     title:"McLeod's Daughters", kind:"Series · Stan",
@@ -181,19 +207,19 @@ var DATA = [
       {name:"Mediaweek", url:"https://www.mediaweek.com.au/stan-s-mcleod-s-daughters-revival-heads-to-victoria"},
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/mcleods-daughters-revival-to-film-in-regional-victoria-42108/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Don't Look", kind:"Feature · Pathline Pictures / Bronte Studios",
     city:"NSW Outback", country:"Australia", region:"ANZ",
     service:"",
     status:"prep",
-    note:"Outback creature horror, formerly titled From Below, directed by Kiah Roache-Turner, with Alyla Browne, George Pullar and Stephen Peacocke. IF Magazine reported on 12 November 2026 that production will now take place in the NSW Outback across February and March 2027. No town or start date published.",
+    note:"Outback horror, formerly titled From Below, directed by Kiah Roache-Turner, with Alyla Browne, George Pullar and Stephen Peacocke. IF Magazine reported on 12 November 2026 that production will now take place in the NSW Outback across February and March 2027. No town or start date published.",
     lat:-31.50, lng:143.50,
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/from-below-becomes-dont-look-with-kiah-roache-turner-set-to-direct/"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Spaceship Earth", kind:"Pilot · Disney+",
@@ -205,47 +231,33 @@ var DATA = [
     sources:[
       {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/regional-wrap-auckland-ik2mq"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Māui & Elvis", kind:"Series · Whakaata Māori / APTN",
     city:"Canterbury (Christchurch)", country:"New Zealand", region:"ANZ",
     service:"",
     status:"shooting",
-    note:"Sci-fi adventure comedy series for children and families, a Māori and Métis/Cree co-production from Whitebait Media and Canada's Mosaic Entertainment, with at least 30 percent of the dialogue in te reo Māori. Production was scheduled to begin in November 2026, and Screen CanterburyNZ, whose production grant backs it, has it filming in November and December. Set mainly in the South Island, with scenes in Vancouver.",
+    note:"Sci-fi adventure comedy series for children and families, a Māori and Métis/Cree co-production from Whitebait Media and Canada's Mosaic Entertainment, with at least 30 percent of the dialogue in te reo Māori. Screen CanterburyNZ, whose production grant backs it, said on 28 October 2026 that it was set to begin production at the University of Canterbury's Kōawa Studios in Christchurch, and the Screen Guild has it filming in November and December. Set mainly in the South Island, with scenes in Vancouver.",
     lat:-43.53, lng:172.64,
     sources:[
+      {name:"Screen CanterburyNZ", url:"https://www.christchurchnz.com/about/news/Production-Grant-renewed"},
       {name:"Whakaata Māori", url:"https://www.whakaatamaori.co.nz/media-releases/maui-elvis-brings-maori-and-metis-cree-indigenous-storytellers-together-in-new-international-co-production"},
-      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/sci-fi-comedy-maui-elvis-whakaata-maori-aptn-39927/"},
-      {name:"Screen CanterburyNZ", url:"https://www.screenguild.co.nz/news/articles/boost-for-canterburys-screen-industry"}
+      {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/boost-for-canterburys-screen-industry"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
-    title:"Queenstown", kind:"Series · Netflix",
-    city:"Queenstown", country:"New Zealand", region:"ANZ",
-    service:"",
-    status:"shooting",
-    note:"Eight-part drama set in Queenstown's luxury ski scene, with Rufus Sewell and Frances O'Connor, made by Silent Firework and Runaway Unicorn. Netflix's first series commissioned and shot in New Zealand. Production began in July 2026, when the Otago Daily Times reported it would film in the resort over six months, with about 450 cast and crew jobs to Christmas. No wrap date published.",
-    lat:-45.03, lng:168.66,
-    sources:[
-      {name:"Netflix Tudum", url:"https://www.netflix.com/tudum/articles/queenstown-series-plot-news"},
-      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/production-begins-on-new-netflix-series-queenstown-38644/"},
-      {name:"Otago Daily Times", url:"https://www.odt.co.nz/regions/queenstown/netflix-shoot-new-drama-queenstown-resort"}
-    ],
-    checked:"2026-11-30"
-  },
-  {
-    title:"Chan", kind:"Series · Three",
+    title:"Chan", kind:"Series · Kevin & Co",
     city:"Auckland", country:"New Zealand", region:"ANZ",
     service:"",
     status:"shooting",
-    note:"Six-part comedy series for Three and ThreeNow from Kevin & Co. The Screen Guild's Auckland wrap of 23 September 2026 has it due to shoot in Auckland during November and December.",
+    note:"Television series from Kevin & Co. The Screen Guild's Auckland wrap of 23 September 2026 has it due to shoot in Auckland during November and December. No wrap date published.",
     lat:-36.85, lng:174.76,
     sources:[
       {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/regional-wrap-auckland-ik2mq"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Pendekar (Warrior)", kind:"Feature · Asia Media Alliance / Nation Pictures",
@@ -257,7 +269,7 @@ var DATA = [
     sources:[
       {name:"Screen Daily", url:"https://www.screendaily.com/news/pendekar-warrior-starring-the-raids-iko-uwais-begins-malaysia-shoot/5222243.article"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"The Day We Start Again", kind:"Feature · Lomo Pictures",
@@ -267,21 +279,10 @@ var DATA = [
     note:"China and Malaysia production from Lomo Pictures, co-produced by Xingyu Group and VYBE, with Bruce Chiu and Charlene An Yu Chin. Filming began on 6 October 2026, about 90 percent of it in Malaysia, and an early plan to finish by mid-November has passed. The Star reported on 15 November that it remained in production, with scenes shot in Kuala Lumpur and more locations planned in Kluang and Luang Prabang, Laos. No wrap date published.",
     lat:3.14, lng:101.69,
     sources:[
-      {name:"The Star", url:"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/15/film-icons-including-from-hong-kong-and-digital-creators-gather-to-open-a-new-chapter-for-039film--platform039"}
+      {name:"The Star", url:"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/15/film-icons-including-from-hong-kong-and-digital-creators-gather-to-open-a-new-chapter-for-039film--platform039"},
+      {name:"Utusan Malaysia", url:"https://www.utusan.com.my/gaya/hiburan/2026/11/tokoh-perfileman-hong-kong-malaysia-berkampung-di-kluang/"}
     ],
-    checked:"2026-11-30"
-  },
-  {
-    title:"Goreng!", kind:"Feature · Clover Films / GSC Movies",
-    city:"Kuala Lumpur", country:"Malaysia", region:"ASEAN",
-    service:"",
-    status:"shooting",
-    note:"Action comedy about a banana fritter stall used as cover for a bank heist, directed by M. Raihan Halim, with Sky Iskandar, Nadhir Nasar and Amelia Henderson. Malay Mail reported on 2 October 2026 that filming was underway, almost entirely in Kuala Lumpur. No shoot length or wrap date published.",
-    lat:3.16, lng:101.71,
-    sources:[
-      {name:"Malay Mail", url:"https://www.malaymail.com/news/showbiz/2026/10/02/pisang-goreng-by-day-bank-heist-by-night-m-raihan-halim-plots-2027-release-for-malaysian-action-comedy-goreng/237440"}
-    ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
     title:"Untitled FX pilot (Hiro Murai)", kind:"Pilot · FX",
@@ -294,21 +295,33 @@ var DATA = [
       {name:"Deadline (via Yahoo)", url:"https://www.yahoo.com/entertainment/tv/articles/jun-che-sean-kaufman-fala-161500524.html"},
       {name:"The A.V. Club", url:"https://www.avclub.com/wong-kar-wai-hiro-murai-teaming-up-fx-pilot-havana-rose-liu"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
   },
   {
-    title:"We Could Be in Love", kind:"Feature · Tiger & Dog Productions",
-    city:"Manila", country:"Philippines", region:"ASEAN",
+    title:"Mantan Jadi Setan", kind:"Feature · Drias Production",
+    city:"Jakarta", country:"Indonesia", region:"ASEAN",
     service:"",
     status:"prep",
-    note:"Indie romantic comedy directed by Marie Jamora, with Jasmine Curtis-Smith, yao, Jamie Chung and Lou Diamond Phillips. Announced in early October 2026 with principal photography to begin in November in New York and Manila. No Manila dates published and no start confirmed yet.",
-    lat:14.60, lng:120.98,
+    note:"Indonesian horror comedy feature directed by Bambang Drias for Drias Production, with a Malaysian investor as executive producer. Kumparan and detikPop reported on 18 and 19 October 2026 that the shoot was scheduled to take place in Jakarta in December 2026. No start confirmed yet, and no wrap date published.",
+    lat:-6.21, lng:106.85,
     sources:[
-      {name:"BroadwayWorld", url:"https://www.broadwayworld.com/bwwtv/article/Photos-WE-COULD-BE-IN-LOVE-to-Launch-with-Curtis-Smith-Chung-Phillips-20261005"},
-      {name:"GMA News", url:"https://www.gmanetwork.com/news/showbiz/chikaminute/1004882/jasmine-curtis-smith-to-star-in-international-indie-film-we-could-be-in-love/story/"},
-      {name:"MEGA", url:"https://mega-asia.com/women/jasmine-curtis-smith-we-could-be-in-love-movie/"}
+      {name:"detikPop", url:"https://www.detik.com/pop/movie/d-8714176/bikin-penasaran-mantan-jadi-setan-bakal-syuting-desember-2026/amp"},
+      {name:"Kumparan", url:"https://kumparan.com/kumparanhits/sudah-putus-malah-dihantui-mantan-dalam-film-mantan-jadi-setan-28ONA3I18dc"}
     ],
-    checked:"2026-11-30"
+    checked:"2026-12-06"
+  },
+  {
+    title:"Red Earth (Đất Đỏ)", kind:"Feature",
+    city:"Ho Chi Minh City", country:"Vietnam", region:"ASEAN",
+    service:"",
+    status:"shooting",
+    note:"Feature about the Vietnamese heroine Võ Thị Sáu, directed by Lê Văn Kiệt and due for release in 2027. Tiền Phong reported on 19 November 2026 that filming had begun, with a launch ceremony in Ho Chi Minh City on 17 November; the shooting locations have not been published. No wrap date published.",
+    lat:10.78, lng:106.70,
+    sources:[
+      {name:"Tiền Phong", url:"https://tienphong.vn/da-tim-duoc-dien-vien-dong-vai-anh-hung-vo-thi-sau-post1895780.tpo"},
+      {name:"Tuổi Trẻ", url:"https://tuoitre.vn/dat-do-mang-anh-hung-vo-thi-sau-tro-lai-man-anh-rong-sau-30-nam-20260413101220623.htm"}
+    ],
+    checked:"2026-12-06"
   }
 ];
 

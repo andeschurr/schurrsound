@@ -11,6 +11,7 @@
 
 - Full name: Ande Schurr
 - Role: Production Sound Mixer, Head of Department (HOD)
+- Roles: production sound mixer, sound recordist (the sound man or sound guy), location sound recordist, audio op for live feeds and live crosses, ENG sound; for drama and feature films, documentary, corporate films and commercials, events and conferences, podcasts and audiobooks (the audio); supplies boom operators and second units; and kit hire
 - Company: Schurr Productions Pte. Ltd.
 - Based: Singapore
 - Works across: Singapore, Malaysia, Indonesia, Thailand, Vietnam, Australia, New Zealand
@@ -78,13 +79,15 @@ package is airline-checkable and travels as luggage.
 - [About](https://schurrsound.com/about): how he works, the sound department, why he is based in Singapore
 - [Drama and feature film](https://schurrsound.com/drama-sound-mixer): head of department work, the Lord of the Flies case study, working with actors and with post
 - [Documentary](https://schurrsound.com/documentary-sound-mixer): small crews, real locations
-- [Live broadcast sound and live crosses, Singapore](https://schurrsound.com/live-broadcast-sound-singapore): presenter mics, IFB and audio to the feed for broadcasters flying in; the Singapore Marathon live crosses with Brad Dillon of Most Wanted Pictures
+- [Live broadcast sound and live crosses, Singapore](https://schurrsound.com/live-broadcast-sound-singapore): presenter mics, IFB and audio to the feed for UK, US and Australian broadcasters and ENG crews flying in; the Singapore Marathon live crosses with Brad Dillon of Most Wanted Pictures
+- [The Singapore Marathon, live to Brisbane](https://schurrsound.com/singapore-marathon): the sound plan for BMA Event Group's live crosses at the 2026 BYD Singapore International Marathon: a sound studio on my waist (a Sound Devices 833, every feed and mic on its own track), my own Wisycom MTP61 feed from each stage box as the main with the host AV team's link as the spare, two channels into the camera and its LiveU, Unity talkback with the sound tech in Brisbane, and heavy RF conflict at the start line solved with the host AV team's sound technician: new frequencies, 100 metres plus
 - [Corporate video and interviews, Singapore](https://schurrsound.com/corporate-video-sound-singapore): one-day shoots, what the client gets
 - [Production sound mixer, Singapore](https://schurrsound.com/production-sound-mixer-singapore): local wireless rules (IMDA), common questions, coverage for shoots based in Singapore
 - [Australia and New Zealand](https://schurrsound.com/production-sound-mixer-australia): New Zealand citizen with full working rights in both countries, no visa needed
 - [Dry hire](https://schurrsound.com/dry-hire): the equipment package for hire from Singapore
 - [Press](https://schurrsound.com/press): interviews, podcasts and features
 - [Field Notes](https://schurrsound.com/notes/): practical writing on permits, wireless RF licensing, budgets and problems solved on location
+- [Radio mics in Singapore: what a visiting crew needs to know](https://schurrsound.com/notes/radio-mics-singapore): the wireless microphone bands and power limits IMDA allows (470 to 534 and 614 to 698 MHz up to 50 mW, 534 to 614 MHz up to 10 mW; checked 6 Dec 2026 against IMDA TS SRD Sep 2023 and S 588/2023), bringing kit through customs, and handling RF conflict on a live job
 - [Recording clean dialogue beside a waterfall](https://schurrsound.com/notes/dialogue-beside-a-waterfall): how a full dialogue scene was recorded metres from a waterfall on "Lord of the Flies"
 - [The Stages](https://schurrsound.com/notes/the-stages): a series on the film studios of Asia-Pacific, visited in person
 - [Shooting in Johor: Iskandar Malaysia Studios](https://schurrsound.com/notes/johor): stages, water tanks, post facilities and how to get there from Singapore

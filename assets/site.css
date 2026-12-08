@@ -875,7 +875,7 @@ body.map nav .series-list a{color:var(--map-ink)}
 body.hx{--hx-pad:clamp(20px,5.2vw,76px);--hx-serif:'Cormorant Garamond',Georgia,serif;--hx-v:clamp(56px,8.4vw,128px)}
 .hx-wrap{max-width:1360px;margin:0 auto;padding-left:var(--hx-pad);padding-right:var(--hx-pad)}
 .hx h2{font-family:var(--hx-serif);font-weight:500;font-size:clamp(34px,5vw,72px);line-height:1.02;letter-spacing:-.012em;margin:0;text-wrap:balance}
-.hx h2.hx-small-h{font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px}
+.hx h2.hx-small-h{font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px;max-width:none;text-wrap:wrap}
 body.hx .btn{padding:16px 26px;font-size:16px;letter-spacing:.02em}
 body.hx main a:focus-visible,body.hx header a:focus-visible,body.hx section a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hx-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
@@ -911,7 +911,7 @@ body.hx main a:focus-visible,body.hx header a:focus-visible,body.hx section a:fo
 .hx-titles{list-style:none;margin-top:10px}
 .hx-titles a{display:grid;grid-template-columns:1fr;row-gap:8px;padding:clamp(20px,2.8vw,36px) 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
 .hx-titles li:last-child a{border-bottom:1px solid var(--line)}
-.hx-titles .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(40px,7.4vw,112px);line-height:.96;letter-spacing:-.015em;color:var(--green)}
+.hx-titles .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(40px,4.2vw,60px);line-height:.96;letter-spacing:-.015em;color:var(--green)} /* desktop cap cut from 112px to 60px, 6 Dec 2026 (Ande: the hero size carried on into the credits); phones unchanged at 40px */
 .hx-titles .m{font-size:15px;color:#6f6a58}
 .hx-titles .r{font-size:clamp(17px,1.5vw,21px);line-height:1.45;max-width:56ch}
 .hx-titles .r strong{color:#7a6629;font-weight:600}
@@ -1087,7 +1087,7 @@ body.hx .hx-reel .hero-reel figcaption{font-size:15px;margin-top:14px;letter-spa
 .hx-credlist{list-style:none;margin:0}
 .hx-credlist li{display:grid;grid-template-columns:1fr;row-gap:6px;padding:clamp(18px,2.4vw,30px) 0;border-top:1px solid var(--line)}
 .hx-credlist li:last-child{border-bottom:1px solid var(--line)}
-.hx-credlist .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(32px,4.8vw,70px);line-height:1;letter-spacing:-.012em;color:var(--green);text-wrap:balance}
+.hx-credlist .t{font-family:var(--hx-serif);font-style:italic;font-weight:500;font-size:clamp(32px,4.2vw,60px);line-height:1;letter-spacing:-.012em;color:var(--green);text-wrap:balance}
 .hx-credlist .m{font-size:15px;color:#6f6a58}
 .hx-credlist .r{font-size:clamp(17px,1.45vw,20px);line-height:1.5;max-width:60ch;color:#3d3b34}
 .hx-credlist .r strong{color:#7a6629;font-weight:600}
@@ -1327,6 +1327,84 @@ html.lb-on{overflow:hidden}
 .bsq-grid figcaption{font-size:13px;line-height:1.4;color:var(--grey);margin:6px 2px 6px;font-style:italic}
 .bsq-more{margin:34px 0 0;font-weight:600}
 @media(min-width:800px){.bsq-grid{columns:3;column-gap:14px;padding:0 24px}.bsq-grid figure{margin-bottom:14px}}
+/* Singapore Marathon job page (6 Dec 2026): the start-line photo as the hero, the signal path drawn as five stations, the dark story band */
+/* Singapore Marathon page, 6 Dec 2026 (Ande 17:54 to 18:01): him first, then the runners, a split
+   screen from the finish to the start; his BMA pass as the one detail; the 833 tracks drawn as a
+   panel that reads as a diagram, not as buttons; the RF conflict told as the story it was. */
+.sgm .bsq-grid{max-width:900px}
+/* two set columns, not CSS columns: Safari left a white gap under the multi-column grid (Ande, 6 Dec 18:19) */
+.sgm .sgm-cols{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-items:start}
+.sgm .sgm-cols .col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.sgm .sgm-cols figure{margin:0}
+@media(min-width:800px){.sgm .sgm-cols{gap:0 14px}.sgm .sgm-cols .col{gap:14px}}
+.sgm-split{position:relative;display:grid;grid-template-columns:38% 1fr;min-height:min(88vh,780px);background:#152a21;color:#fff}
+.sgm-me{position:relative;margin:0;overflow:hidden}
+.sgm-me img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sgm-run{position:relative;overflow:hidden;border-left:3px solid var(--gold);display:flex;align-items:flex-start}
+.sgm-run>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.sgm-run::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,42,33,.84) 0%,rgba(21,42,33,.58) 34%,rgba(21,42,33,.06) 64%,rgba(21,42,33,.26) 100%)}
+.sgm-run-in{position:relative;z-index:1;padding:88px clamp(24px,4vw,56px) 40px}
+.sgm-split h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(42px,5.4vw,84px);line-height:.98;letter-spacing:-.015em;margin:0;color:#fff;text-wrap:balance;max-width:12ch}
+.sgm-split .bsq-for,.sgm-split .bsq-sub{text-shadow:0 1px 14px rgba(0,0,0,.7)}
+@media(max-width:959px){
+  .sgm-split{display:block;min-height:0}
+  .sgm-me{aspect-ratio:3/2}
+  .sgm-me img{object-position:50% 17%}
+  .sgm-run{border-left:0;border-top:3px solid var(--gold);min-height:360px}
+  .sgm-run-in{padding:30px 24px 36px}
+  .sgm-run::after{background:linear-gradient(180deg,rgba(21,42,33,.80) 0%,rgba(21,42,33,.70) 55%,rgba(21,42,33,.82) 100%)}
+  .sgm-split h1{font-size:clamp(40px,10.5vw,64px);max-width:13ch}
+}
+@media(max-width:599px){.sgm-me{aspect-ratio:4/5}.sgm-me img{object-position:50% 14%}}
+.sgm-intro .rd{position:relative}
+.sgm-pass{float:right;width:112px;height:auto;margin:-8px -2px 10px 16px;transform:rotate(3.5deg);filter:drop-shadow(0 8px 14px rgba(21,42,33,.32));position:relative;z-index:2}
+@media(min-width:600px){.sgm-pass{width:164px;margin:-92px -6px 12px 26px}}
+@media(min-width:1180px){.sgm-pass{position:absolute;float:none;right:-236px;top:-150px;width:206px;margin:0}}
+.sgm-path{background:var(--cream);padding:58px 0 64px}
+.sgm-path .prose h2{margin-top:0;text-wrap:balance}
+.sgm-desk{max-width:980px;margin:30px auto 0;padding:0 24px}
+.sgm-desk-in{background:#152a21;color:#efe9d6;border-radius:6px;padding:20px clamp(16px,3vw,30px) 18px}
+.sgm-desk-h{font-size:14px;letter-spacing:.02em;color:#c9c3ae;margin:0 0 6px}
+.sgm-tracks{list-style:none;margin:0;padding:0}
+.sgm-tracks li{display:grid;grid-template-columns:40px minmax(0,1fr) 92px 44px;align-items:center;gap:4px 16px;padding:12px 0;margin:0;border-top:1px solid rgba(239,233,214,.14)}
+.sgm-tracks li:first-child{border-top:0}
+.sgm-tracks .n{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1;color:#dcbd5e;text-align:center}
+.sgm-tracks .w b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:22px;line-height:1.15;color:#fff}
+.sgm-tracks .w>span{display:block;font-size:14.5px;line-height:1.4;color:#c9c3ae;margin-top:2px}
+.sgm-tracks .st{font-size:13px;color:#e6e0cc;white-space:nowrap}
+.sgm-tracks .st::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:#6b716b}
+.sgm-tracks .st.on::before{background:#6fcf7a}
+.sgm-tracks .st.ready::before{background:#dcbd5e}
+.sgm-tracks .to{font-size:13px;font-weight:600;letter-spacing:.04em;color:#dcbd5e;white-space:nowrap;text-align:right}
+.sgm-tracks .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:560px){
+  .sgm-tracks li{grid-template-columns:30px minmax(0,1fr) auto;gap:2px 12px}
+  .sgm-tracks .st{grid-column:2}
+  .sgm-tracks .to{grid-column:3;grid-row:1 / span 2}
+  .sgm-tracks .n{font-size:26px}
+}
+.sgm-flow{margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(239,233,214,.14);font-size:15px;line-height:1.7;color:#efe9d6}
+.sgm-flow .ar{color:#dcbd5e;margin:0 .5em}
+.sgm-if-h{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:21px;color:var(--green);margin:24px 0 8px}
+.sgm-if{list-style:none;margin:0;padding:0}
+.sgm-if li{margin:0 0 8px;font-size:16px;line-height:1.55;color:var(--ink)}
+.sgm-if b{color:var(--green)}
+.sgm-catch h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:var(--fs-h1);line-height:1.05;color:#fff;margin:0 0 22px;text-wrap:balance}
+.sgm-catch p{font-size:19px;line-height:1.6;color:#e6e0cc;margin:0 0 16px}
+.sgm-catch p:last-child{margin-bottom:0}
+.sgm-catch .sgm-lead{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(22px,3vw,27px);line-height:1.3;color:#dcbd5e;margin:0 0 20px}
+.sgm-range{margin:24px 0 26px;padding:18px 0 6px;border-top:1px solid rgba(239,233,214,.18);border-bottom:1px solid rgba(239,233,214,.18)}
+.sgm-range .r{display:grid;grid-template-columns:132px minmax(0,1fr) 104px;align-items:center;gap:14px;margin:0 0 14px}
+.sgm-range .lab{font-size:14px;color:#c9c3ae}
+.sgm-range .bar{position:relative;height:10px;background:rgba(239,233,214,.12);border-radius:5px;overflow:hidden}
+.sgm-range .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+.sgm-range .r-before .bar i{width:18%;background:#c4553f}
+.sgm-range .r-after .bar i{width:94%;background:linear-gradient(90deg,#dcbd5e 85%,rgba(220,189,94,.35))}
+.sgm-range .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1;color:#fff;text-align:right;white-space:nowrap}
+@media(max-width:520px){.sgm-range .r{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.sgm-range .lab{grid-column:1 / -1}}
+.sgm-roles{margin:14px 0 0;font-size:16px;line-height:1.6;color:var(--ink)}
+.prose figure.sgm-screen{max-width:480px}
+.sgm-screen img{display:block;width:100%;height:auto;border-radius:3px}
 
 /* Field recordings on the difficult-locations page */
 .prose figure.listen{margin:22px 0;padding:16px 18px;background:#f1ecdc;border-left:3px solid var(--gold)}
@@ -1604,6 +1682,13 @@ html{scroll-padding-top:84px}
 .tx-up a:hover{color:var(--green);border-bottom-color:var(--gold)}
 /* the five kinds of day carry their dot wherever they are listed */
 .hx-rows a[class*="kd-"] .t::before{content:"";display:inline-block;width:.3em;height:.3em;border-radius:50%;background:var(--kd);margin-right:.3em;vertical-align:.16em}
+/* The marathon story under Live broadcast on the home list (Ande, 6 Dec 19:52): one of the five, not a sixth */
+.hx-rows .hx-sub a{padding-top:14px;padding-bottom:16px;padding-left:clamp(20px,3.2vw,44px);border-top-style:dashed}
+.hx-rows .hx-sub .t{font-size:clamp(21px,2.2vw,30px)}
+.hx-also{margin:18px 0 0;font-size:clamp(16px,1.3vw,18px);line-height:1.55;color:#4a4840}
+.hx-also a{color:var(--green);font-weight:600}
+.hx-rows .hx-sub .d{font-size:clamp(15.5px,1.25vw,18px)}
+@media(min-width:900px){.hx-rows .hx-sub a{padding-top:18px;padding-bottom:20px;padding-left:0}.hx-rows .hx-sub .t{padding-left:30px}}
 /* the menu: Difficult locations first, with its wave, quieter than the map's pill */
 .nav-links li.nav-loc a{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--green)}
 .nav-links li.nav-loc .ti{width:20px;height:20px}
@@ -1820,3 +1905,19 @@ body.map .stage-off:hover{color:var(--green)}
 .dtg-lab{display:inline-block;min-width:10.4em;text-align:center}
 .dtg-say{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.dtg-play::before,.dtg-vid .reel-start::before,.dtg-play::after,.dtg-vid .reel-start::after,.dtg-bulbs i,.dtg-lights{transition:none}}
+/* Live broadcast in the bar (6 Dec 2026): "Live" on laptops, "Live broadcast" in the phone menu.
+   The bar is full between 961 and 1099 px, so there it stays in the footer and the home page only;
+   from 1200 to 1365 px the gaps and the name close up a little to make room. */
+.nav-links .nl-b{display:none}
+@media(max-width:960px){.nav-links .nl-b{display:inline}}
+@media(min-width:961px) and (max-width:1099px){.nav-links li.nav-live{display:none}}
+@media(min-width:1200px) and (max-width:1365px){nav .nav-links{gap:17px}nav .wordmark{letter-spacing:.22em}}
+@media(min-width:1200px) and (max-width:1239px){nav .nav-links{gap:14px}}
+
+/* The Wild Track issue 02: three notes */
+.hx-sec .ep-notes h2.ep-notes-h{font-family:var(--hx-sans,Inter,sans-serif);font-weight:600;font-size:15px;line-height:1.4;letter-spacing:0;color:#7a6629;margin:0 0 4px;max-width:none;text-wrap:wrap}
+.ep-notes .hx-say:first-of-type{margin-top:clamp(16px,2vw,24px)}
+.ep-fig{margin:clamp(20px,3vw,32px) 0 0;max-width:420px}
+.ep-fig img{display:block;width:100%;height:auto;border-radius:2px}
+.ep-fig figcaption{font-size:15px;color:#5a574d;margin-top:8px}
+.ep-new{margin-top:clamp(36px,5vw,56px)}
