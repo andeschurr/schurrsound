@@ -179,6 +179,7 @@ document.addEventListener('play', function (e) {
       e.preventDefault();
       var f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + box.getAttribute('data-yt') + '?autoplay=1&rel=0' +
+        (box.getAttribute('data-yt-start') ? '&start=' + box.getAttribute('data-yt-start') : '') +
         (/[?&]quiet\b/.test(location.search) ? '&mute=1' : '');
       f.title = box.getAttribute('data-yt-title') || 'Official trailer';
       f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
