@@ -24,8 +24,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=202612102345">
-<script src="/assets/site.js?v=202612102345" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=202612102350">
+<script src="/assets/site.js?v=202612102350" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -125,7 +125,7 @@
           "name": "Can you record above 20 kHz?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes: Sennheiser microphones to 50 kHz. For 100 kHz, bring a Sanken CO-100K and I’ll use it."
+            "text": "Yes: Sennheiser microphones to 50 kHz."
           }
         },
         {
@@ -133,7 +133,7 @@
           "name": "How many days do we need?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, we have others. A fourth night is easy to add."
+            "text": "Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, we have others."
           }
         },
         {
@@ -229,25 +229,16 @@
   <section class="ns-dayband" aria-labelledby="ns-day-h">
     <div class="ns-wrap">
       <h2 class="ns-h2" id="ns-day-h">Three dawns and three nights.</h2>
-      <p class="ns-lede">The trip follows the forest&rsquo;s day. Three dawns and three nights, so if rain takes one session, we have others.</p>
-      <div class="ns-day" data-tabs>
-        <div class="ns-bar" role="tablist" aria-label="The forest&rsquo;s day, dawn to dawn">
-        <button type="button" role="tab" class="ph-dawn" id="ns-t-dawn" aria-controls="ns-p-dawn" aria-selected="true"><span class="tm">5am</span><span class="nm">Dawn chorus</span></button>
-        <button type="button" role="tab" class="ph-canopy" id="ns-t-canopy" aria-controls="ns-p-canopy" aria-selected="false"><span class="tm">7am</span><span class="nm">Canopy</span></button>
-        <button type="button" role="tab" class="ph-rest" id="ns-t-rest" aria-controls="ns-p-rest" aria-selected="false"><span class="tm">11am</span><span class="nm">Listen back, rest</span></button>
-        <button type="button" role="tab" class="ph-water" id="ns-t-water" aria-controls="ns-p-water" aria-selected="false"><span class="tm">3pm</span><span class="nm">Water</span></button>
-        <button type="button" role="tab" class="ph-dusk" id="ns-t-dusk" aria-controls="ns-p-dusk" aria-selected="false"><span class="tm">6pm</span><span class="nm">Dusk</span></button>
-        <button type="button" role="tab" class="ph-night" id="ns-t-night" aria-controls="ns-p-night" aria-selected="false"><span class="tm">7pm</span><span class="nm">Night</span></button>
-        <button type="button" role="tab" class="ph-over" id="ns-t-over" aria-controls="ns-p-over" aria-selected="false"><span class="tm">Midnight</span><span class="nm">Overnight</span></button>
-        </div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-dawn" aria-labelledby="ns-t-dawn"><p class="when">5 to 7am</p><h3>Dawn chorus</h3><p class="say">Gibbons sing; orangutans call around 6 to 6:30am, while all is still.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-canopy" aria-labelledby="ns-t-canopy"><p class="when">7 to 11am</p><h3>Canopy</h3><p class="say">The canopy walkway, about 26 metres up, takes us level with the birds.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-rest" aria-labelledby="ns-t-rest"><p class="when">11am to 3pm</p><h3>Listen back, rest</h3><p class="say">We listen back to the morning, and rest before the long evening.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-water" aria-labelledby="ns-t-water"><p class="when">3 to 6pm</p><h3>Water</h3><p class="say">River, streams, rain and leaves, in long, clean takes.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-dusk" aria-labelledby="ns-t-dusk"><p class="when">Around 6pm</p><h3>Dusk</h3><p class="say">Cicadas at 6pm.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-night" aria-labelledby="ns-t-night"><p class="when">7pm to midnight</p><h3>Night</h3><p class="say">Then frogs and insects. Every evening we listen back together; bring your demo.</p></div>
-      <div class="ns-panel" role="tabpanel" id="ns-p-over" aria-labelledby="ns-t-over"><p class="when">Midnight to 5am</p><h3>Overnight</h3><p class="say">Recorders run until morning.</p></div>
-      </div>
+      <p class="ns-lede">The trip follows the forest&rsquo;s day, and this is what we record at each hour. Three dawns and three nights, so if rain takes one session, we have others.</p>
+      <ol class="ns-hours">
+        <li class="ph-dawn"><p class="when">5 to 7am</p><h3>Dawn chorus</h3><p class="say">Gibbons sing; orangutans call around 6 to 6:30am, while all is still.</p></li>
+        <li class="ph-canopy"><p class="when">7 to 11am</p><h3>Canopy</h3><p class="say">The canopy walkway, about 26 metres up, takes us level with the birds.</p></li>
+        <li class="ph-rest"><p class="when">11am to 3pm</p><h3>Listen back, rest</h3><p class="say">We listen back to the morning, and rest before the long evening.</p></li>
+        <li class="ph-water"><p class="when">3 to 6pm</p><h3>Water</h3><p class="say">River, streams, rain and leaves, in long, clean takes.</p></li>
+        <li class="ph-dusk"><p class="when">Around 6pm</p><h3>Dusk</h3><p class="say">Cicadas at 6pm.</p></li>
+        <li class="ph-night"><p class="when">7pm to midnight</p><h3>Night</h3><p class="say">Then frogs and insects. Every evening we listen back together; bring your demo.</p></li>
+        <li class="ph-over"><p class="when">Midnight to 5am</p><h3>Overnight</h3><p class="say">Recorders run until morning.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -257,7 +248,7 @@
       <ul class="ns-grid">
         <li><h3>Near and far</h3><p>Shotguns close to calling perches; a parabolic dish for distant calls.</p></li>
         <li><h3>Quiet to intense</h3><p>Long takes that rise and fall, in 32-bit float.</p></li>
-        <li><h3>High frequency</h3><p>Sennheiser to 50 kHz. Bring a Sanken CO-100K and I&rsquo;ll use it.</p></li>
+        <li><h3>High frequency</h3><p>Sennheiser to 50 kHz.</p></li>
         <li><h3>Stereo and ambisonic</h3><p>An ambisonic microphone as well as stereo, for games and immersive mixes.</p></li>
         <li><h3>Live</h3><p>A headphone feed each, and a listen-back every evening. Bring your demo.</p></li>
         <li><h3>Home</h3><p>Every file on a drive; named selects and a log within a week.</p></li>
@@ -292,8 +283,6 @@
         <li>My flights, room and meals<span>Included</span></li>
         <li>Our private guide from the lodge<span>Included</span></li>
       </ul>
-      <p>You cover your own flights, rooms and meals, and I book your rooms with mine. A fourth night, if you want one, at cost.</p>
-      <p>Half to book, half on delivery.</p>
     </div>
   </section>
 
@@ -317,8 +306,8 @@
       <details class="fold"><summary>Where can we record wild orangutans?</summary><p>In Danum Valley, Sabah, in Malaysian Borneo, where wild orangutans live in primary rainforest. We stay at the Borneo Rainforest Lodge, about two hours by road from Lahad Datu.</p></details>
       <details class="fold"><summary>When do orangutans and gibbons call?</summary><p>At dawn. Gibbons sing, and orangutans call around 6 to 6:30am, while all is still. We are in place before first light.</p></details>
       <details class="fold"><summary>What do you deliver?</summary><p>WAV files in 32-bit float, up to 192 kHz, in stereo and ambisonic. Every file on a drive, with named selects and a log within a week.</p></details>
-      <details class="fold"><summary>Can you record above 20 kHz?</summary><p>Yes: Sennheiser microphones to 50 kHz. For 100 kHz, bring a Sanken CO-100K and I&rsquo;ll use it.</p></details>
-      <details class="fold"><summary>How many days do we need?</summary><p>Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, we have others. A fourth night is easy to add.</p></details>
+      <details class="fold"><summary>Can you record above 20 kHz?</summary><p>Yes: Sennheiser microphones to 50 kHz.</p></details>
+      <details class="fold"><summary>How many days do we need?</summary><p>Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, we have others.</p></details>
       <details class="fold"><summary>What is included?</summary><p>My fee and all my recording kit, my flights, room and meals, and our private guide from the lodge. All in, one invoice.</p></details>
       <details class="fold"><summary>Do you only record in Borneo?</summary><p>No. I record ambiences and sound effects across Southeast Asia, and travel for the right project.</p></details>
     </div>

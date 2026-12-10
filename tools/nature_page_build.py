@@ -27,10 +27,10 @@ FAQ = [
      "WAV files in 32-bit float, up to 192 kHz, in stereo and ambisonic. Every file on a drive, "
      "with named selects and a log within a week."),
     ("Can you record above 20 kHz?",
-     "Yes: Sennheiser microphones to 50 kHz. For 100 kHz, bring a Sanken CO-100K and I&rsquo;ll use it."),
+     "Yes: Sennheiser microphones to 50 kHz."),
     ("How many days do we need?",
      "Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, "
-     "we have others. A fourth night is easy to add."),
+     "we have others."),
     ("What is included?",
      "My fee and all my recording kit, my flights, room and meals, and our private guide from the lodge. "
      "All in, one invoice."),
@@ -112,19 +112,14 @@ PHASES = [
     ("over", "Midnight", "Overnight", "Midnight to 5am",
      "Recorders run until morning."),
 ]
-tabs = "\n".join(
-    f'        <button type="button" role="tab" class="ph-{k}" id="ns-t-{k}" aria-controls="ns-p-{k}" '
-    f'aria-selected="{"true" if n == 0 else "false"}"><span class="tm">{tm}</span><span class="nm">{nm}</span></button>'
-    for n, (k, tm, nm, when, say) in enumerate(PHASES))
-panels = "\n".join(
-    f'      <div class="ns-panel" role="tabpanel" id="ns-p-{k}" aria-labelledby="ns-t-{k}">'
-    f'<p class="when">{when}</p><h3>{nm}</h3><p class="say">{say}</p></div>'
+hours = "\n".join(
+    f'        <li class="ph-{k}"><p class="when">{when}</p><h3>{nm}</h3><p class="say">{say}</p></li>'
     for (k, tm, nm, when, say) in PHASES)
 
 HOW = [
     ("Near and far", "Shotguns close to calling perches; a parabolic dish for distant calls."),
     ("Quiet to intense", "Long takes that rise and fall, in 32-bit float."),
-    ("High frequency", "Sennheiser to 50 kHz. Bring a Sanken CO-100K and I&rsquo;ll use it."),
+    ("High frequency", "Sennheiser to 50 kHz."),
     ("Stereo and ambisonic", "An ambisonic microphone as well as stereo, for games and immersive mixes."),
     ("Live", "A headphone feed each, and a listen-back every evening. Bring your demo."),
     ("Home", "Every file on a drive; named selects and a log within a week."),
@@ -209,13 +204,10 @@ main = f"""<main class="ns">
   <section class="ns-dayband" aria-labelledby="ns-day-h">
     <div class="ns-wrap">
       <h2 class="ns-h2" id="ns-day-h">Three dawns and three nights.</h2>
-      <p class="ns-lede">The trip follows the forest&rsquo;s day. Three dawns and three nights, so if rain takes one session, we have others.</p>
-      <div class="ns-day" data-tabs>
-        <div class="ns-bar" role="tablist" aria-label="The forest&rsquo;s day, dawn to dawn">
-{tabs}
-        </div>
-{panels}
-      </div>
+      <p class="ns-lede">The trip follows the forest&rsquo;s day, and this is what we record at each hour. Three dawns and three nights, so if rain takes one session, we have others.</p>
+      <ol class="ns-hours">
+{hours}
+      </ol>
     </div>
   </section>
 
@@ -255,8 +247,6 @@ main = f"""<main class="ns">
         <li>My flights, room and meals<span>Included</span></li>
         <li>Our private guide from the lodge<span>Included</span></li>
       </ul>
-      <p>You cover your own flights, rooms and meals, and I book your rooms with mine. A fourth night, if you want one, at cost.</p>
-      <p>Half to book, half on delivery.</p>
     </div>
   </section>
 

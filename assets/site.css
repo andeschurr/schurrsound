@@ -1981,34 +1981,22 @@ body.map .stage-off:hover{color:var(--green)}
 .ns-dayband{background:var(--ns-night);color:var(--cream);padding:clamp(56px,8vw,112px) 0}
 .ns-dayband .ns-h2{color:#fff}
 .ns-dayband .ns-lede{color:#e6e0cc}
-.ns-bar{display:flex;gap:2px;margin:0;padding:0}
-.ns-bar button{flex:var(--h,2) 1 0;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:118px;margin:0;padding:12px 12px 14px;border:0;border-radius:0;font:inherit;text-align:left;cursor:pointer;color:#fff}
-.ns-bar .tm{font-size:13.5px;font-variant-numeric:tabular-nums;opacity:.9}
-.ns-bar .nm{font-family:var(--ns-serif);font-weight:500;font-size:clamp(18px,1.7vw,23px);line-height:1.08}
-.ns-bar button[aria-selected="true"]{box-shadow:inset 0 -5px 0 var(--cream)}
-.ns-bar button:focus-visible{outline:2px solid #fff;outline-offset:-5px}
-.ns-bar .ph-dawn{--h:2;background:linear-gradient(90deg,#1b3227 0%,#7d6c3e 62%,#b8a15c 100%)}
-.ns-bar .ph-canopy{--h:4;background:#5b7449}
-.ns-bar .ph-rest{--h:4;background:#e3dbbf;color:var(--ink)}
-.ns-bar .ph-rest[aria-selected="true"]{box-shadow:inset 0 -5px 0 var(--green)}
-.ns-bar .ph-water{--h:3;background:#3b5a53}
-.ns-bar .ph-dusk{--h:1.6;background:linear-gradient(90deg,#b8a15c 0%,#8c5c30 100%)}
-.ns-bar .ph-night{--h:5;background:#1e3a2f}
-.ns-bar .ph-over{--h:5;background:#0b1913}
-.ns-panel{margin-top:clamp(26px,3.4vw,40px)}
-.ns-panel[hidden]{display:none}
-.ns-panel .when{font-size:14px;color:var(--gold-soft);margin:0 0 6px;font-variant-numeric:tabular-nums}
-.ns-panel h3{font-family:var(--ns-serif);font-weight:500;font-size:clamp(28px,3.2vw,42px);line-height:1.05;color:#fff;margin:0 0 12px}
-.ns-panel .say{font-family:var(--ns-serif);font-style:italic;font-size:clamp(22px,2.5vw,32px);line-height:1.3;color:#e6e0cc;margin:0;max-width:34ch}
-@media(min-width:900px){.ns-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);column-gap:48px;align-items:start}
-  .ns-panel .say{grid-column:2;grid-row:1 / span 2;padding-top:6px}}
-.ns-day:not(.ready) .ns-bar{display:none}
-.ns-day:not(.ready) .ns-panel{padding-top:22px;border-top:1px solid rgba(240,234,216,.18)}
-@media(max-width:760px){
-  .ns-bar{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -24px;padding:0 24px}
-  .ns-bar::-webkit-scrollbar{display:none}
-  .ns-bar button{flex:0 0 auto;width:124px;min-height:100px;scroll-snap-align:start}
-}
+/* The forest's day, dawn to dawn: every part shows at once, each in its own light (10 Dec 23:30;
+   the first version was tabs, and a click only swapped the line underneath, too easy to miss).
+   Seven columns from 900px; a stack on phones, read top to bottom like the day. */
+.ns-hours{list-style:none;display:grid;gap:2px;margin:0;padding:0}
+.ns-hours li{margin:0;padding:16px 18px 20px;color:#fff}
+.ns-hours .when{font-size:13.5px;line-height:1.3;margin:0 0 6px;font-variant-numeric:tabular-nums;opacity:.92}
+.ns-hours h3{font-family:var(--ns-serif);font-weight:500;font-size:clamp(22px,2vw,26px);line-height:1.08;margin:0 0 10px;color:inherit}
+.ns-hours .say{font-family:var(--ns-serif);font-style:italic;font-size:19px;line-height:1.35;margin:0}
+.ns-hours .ph-dawn{background:linear-gradient(180deg,#1b3227 0%,#6f6038 100%)}
+.ns-hours .ph-canopy{background:#5b7449}
+.ns-hours .ph-rest{background:#e3dbbf;color:var(--ink)}
+.ns-hours .ph-water{background:#3b5a53}
+.ns-hours .ph-dusk{background:linear-gradient(180deg,#a68e4f 0%,#7a5029 100%)}
+.ns-hours .ph-night{background:#1e3a2f}
+.ns-hours .ph-over{background:#0b1913;box-shadow:inset 0 0 0 1px rgba(240,234,216,.14)}
+@media(min-width:900px){.ns-hours{grid-template-columns:repeat(7,minmax(0,1fr))}.ns-hours li{min-height:290px;padding:14px 14px 22px}}
 
 .ns-how{padding:clamp(56px,8vw,104px) 0}
 .ns-how .ns-h2{color:var(--green)}
