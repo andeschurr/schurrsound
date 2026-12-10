@@ -154,10 +154,10 @@ gal = "\n".join([
     gfig("boom-mic-light-through-palms",
          "A boom microphone in a windshield, held up into sunlight streaming through palm fronds",
          "The boom in the light through the palms."),
-    gfig("plant-mic-in-tree-bark",
+    gfig("plant-mic-in-tree-bark-v2",
          "A small microphone tucked into a strip of tree bark beside its transmitter in a clear rain bag",
          "A plant mic: a DPA 6061 inside tree bark, its transmitter in a rain bag."),
-    gfig("recorder-rain-cover-foggy-jungle",
+    gfig("recorder-rain-cover-foggy-jungle-v2",
          "A sound bag under a clear rain cover on the floor of a foggy rainforest, crew beyond",
          "Fog in the rainforest, the recorder under its rain cover."),
 ])
