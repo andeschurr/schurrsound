@@ -189,7 +189,7 @@ main = f"""<main class="ns">
 
   <section class="ns-brief" aria-labelledby="ns-brief-h">
     <div class="ns-wrap">
-      <h2 class="ns-h2" id="ns-brief-h">Your brief, my plan.</h2>
+      <h2 class="ns-h2" id="ns-brief-h">What you need, how I do it.</h2>
       <dl class="ns-plan">
 {plan}
       </dl>
