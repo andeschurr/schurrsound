@@ -2031,7 +2031,8 @@ body.map .stage-off:hover{color:var(--green)}
 .ns-gal figure{margin:0}
 .ns-gal img{display:block;width:100%;height:auto;border-radius:2px;background:#152a21}
 .ns-gal figcaption{font-size:13px;line-height:1.4;color:var(--grey);margin:6px 2px 8px;font-style:italic}
-@media(min-width:900px){.ns-gal{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.ns-gal{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:899px){.ns-gal figure:last-child{grid-column:1 / -1}}
 
 .ns-faq{padding:0 0 clamp(56px,8vw,96px)}
 .ns-faq .ns-h2{color:var(--green)}

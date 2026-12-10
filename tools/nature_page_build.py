@@ -27,7 +27,7 @@ FAQ = [
      "WAV files in 32-bit float, up to 192 kHz, in stereo and ambisonic. Every file on a drive, "
      "with named selects and a log within a week."),
     ("Can you record above 20 kHz?",
-     "Yes: Sennheiser microphones to 50 kHz."),
+     "Yes: Sennheiser microphones to 50 kHz, recorded at 192 kHz. The extra top end matters in post: slow a call down or drop it an octave, and it stays crisp instead of going dull. That is how insects, frogs and birds become creature voices and new textures."),
     ("How many days do we need?",
      "Three nights at the lodge gives us three dawns and three nights, so if rain takes one session, "
      "we have others."),
@@ -35,7 +35,7 @@ FAQ = [
      "My fee and all my recording kit, my flights, room and meals, and our private guide from the lodge. "
      "All in, one invoice."),
     ("Do you only record in Borneo?",
-     "No. I record ambiences and sound effects across Southeast Asia, and travel for the right project."),
+     "No. I record ambiences and sound effects across Southeast Asia."),
 ]
 
 def plain(s):
@@ -147,7 +147,7 @@ plan = "\n".join(f'        <div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in PLAN
 def gfig(name, alt, cap):
     s = f"/img/nature/{name}"
     return (f'    <figure><img src="{s}-800.jpg" srcset="{s}-800.jpg 800w, {s}-1200.jpg 1200w" '
-            f'sizes="(min-width:900px) 270px, 50vw" width="1200" height="1500" loading="lazy" alt="{alt}">'
+            f'sizes="(min-width:900px) 370px, 50vw" width="1200" height="1500" loading="lazy" alt="{alt}">'
             f'<figcaption>{cap}</figcaption></figure>')
 
 gal = "\n".join([
@@ -160,12 +160,7 @@ gal = "\n".join([
     gfig("recorder-rain-cover-foggy-jungle",
          "A sound bag under a clear rain cover on the floor of a foggy rainforest, crew beyond",
          "Fog in the rainforest, the recorder under its rain cover."),
-]) + "\n" + (
-    '    <figure><img src="/img/nature/recorder-in-bag-before-a-take-800.jpg" '
-    'srcset="/img/nature/recorder-in-bag-before-a-take-800.jpg 800w, /img/nature/recorder-in-bag-before-a-take-1200.jpg 1200w" '
-    'sizes="(min-width:900px) 270px, 50vw" width="1200" height="960" loading="lazy" '
-    'alt="A Sound Devices recorder in its bag, the gain knobs glowing green">'
-    '<figcaption>The recorder in its bag, before a take.</figcaption></figure>')
+])
 
 faq = "\n".join(f'      <details class="fold"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)
 
