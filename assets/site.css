@@ -1920,3 +1920,37 @@ body.map .stage-off:hover{color:var(--green)}
 .ep-fig img{display:block;width:100%;height:auto;border-radius:2px}
 .ep-fig figcaption{font-size:15px;color:#5a574d;margin-top:8px}
 .ep-new{margin-top:clamp(36px,5vw,56px)}
+
+/* The showreel player ([data-sr], 10 Dec 2026): the reel streams from this site. The reel is
+   framed 2.39:1 inside a 16:9 picture, so the box is cut to the picture and the black bars never
+   show (full screen shows the whole frame). The same player, cover and chapters on the home page
+   and the drama page; the film pages and the waterfall note open it at their own scene. */
+.sr .reel{padding-top:0;aspect-ratio:1920/806;overflow:hidden;background:#000}
+@supports not (aspect-ratio:1/1){.sr .reel{padding-top:41.98%}}
+.sr video{position:absolute;top:0;left:0;width:100%;height:100%;display:block;object-fit:cover;object-position:50% 48%;background:#000}
+.sr video:fullscreen{object-fit:contain}
+.sr video:-webkit-full-screen{object-fit:contain}
+.sr .reel-start{z-index:2;flex-direction:column;gap:14px;font-size:16px;letter-spacing:.03em;color:var(--cream);text-decoration:none}
+.sr .reel-start::before{content:"";width:68px;height:68px;border-radius:50%;border:2px solid var(--gold);
+  background:rgba(18,36,29,.52) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d6c493' d='M9 5.5v13l10.5-6.5z'/%3E%3C/svg%3E") no-repeat 54% 50%/30px 30px;
+  transition:background-color .2s ease,transform .2s ease}
+.sr .reel-start:hover::before,.sr .reel-start:focus-visible::before{background-color:rgba(184,161,92,.4);transform:scale(1.05)}
+.sr .reel-start:focus-visible{outline:2px solid var(--gold);outline-offset:-6px}
+.sr .reel-start span{text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.sr.is-on .reel-start{display:none}
+.sr-ch{list-style:none;margin:18px 0 0;padding:0;display:grid;column-gap:clamp(24px,3.4vw,56px);border-top:1px solid rgba(240,234,216,.2)}
+.sr-ch li{margin:0;border-bottom:1px solid rgba(240,234,216,.2)}
+.sr-ch button{display:grid;grid-template-columns:3.1em minmax(0,1fr);column-gap:10px;align-items:baseline;width:100%;margin:0;padding:12px 8px 13px 6px;border:0;border-radius:0;background:none;font:inherit;text-align:left;color:var(--cream);cursor:pointer}
+.sr-ch .tm{font-size:14px;color:var(--gold-soft);font-variant-numeric:tabular-nums}
+.sr-ch .t{font-family:var(--hx-serif,'Cormorant Garamond',Georgia,serif);font-weight:500;font-size:clamp(21px,1.9vw,26px);line-height:1.15;color:#fff}
+.sr-ch .d{grid-column:2;font-size:14.5px;line-height:1.4;color:#c9c3ae;margin-top:3px}
+.sr-ch .d em{color:var(--cream)}
+.sr-ch button:hover .t{color:var(--gold-soft)}
+.sr-ch button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.sr-ch button[aria-current]{background:rgba(184,161,92,.14)}
+.sr-ch button[aria-current] .tm{color:#fff}
+@media(min-width:760px){.sr-ch{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(4,auto)}}
+.sr-all{margin:0;padding:0;border:0;background:none;font:inherit;font-style:normal;color:var(--green);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;cursor:pointer}
+.sr-all:hover{color:var(--gold)}
+@media(max-width:520px){.sr .reel-start{gap:10px;font-size:15px}.sr .reel-start::before{width:54px;height:54px;background-size:24px 24px}}
+@media(prefers-reduced-motion:reduce){.sr .reel-start::before{transition:none}}

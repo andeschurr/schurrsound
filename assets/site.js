@@ -105,67 +105,121 @@
   });
 })();
 
-/* The showreel: one press on play and it plays with the sound on (Ande, 23 Nov 2026:
-   muted autoplay meant play, then unmute, "two points of friction"). No autoplay and
-   never muted: the press lands on Wistia's own play button, inside the player, so every
-   browser lets the sound play. The player loads as it nears the screen. Without
-   JavaScript the link opens the reel.
-   data-reel-start (seconds) skips the reel's opening title card: the reel starts there,
-   loops back to there, and cannot be scrubbed to before it. Remove the attribute once
-   the card has been trimmed off the video itself in Wistia. */
+/* The showreel ([data-sr]), from 10 Dec 2026 served from this site itself: no Wistia,
+   no YouTube (Wistia failed twice in an hour on 9 Dec; Ande didn't like YouTube's player).
+   The reel is streamed in short pieces from /media/showreel/v1/ at three sizes (1080, 720,
+   480), so a phone on a slow line still plays at once. The file starts on Jack at the pool,
+   faded in from black: the title card is trimmed off the video itself.
+   One press on play and it plays with the sound on (Ande, 23 Nov 2026: never autoplay,
+   never muted). Safari plays the stream itself; other browsers get the hls.js library
+   (assets/vendor, Apache 2.0), fetched as the player nears the screen.
+   data-sr-start and data-sr-end (seconds) make a scene player, e.g. Piggy and the conch:
+   it plays its scene once, then waits at the start. [data-sr-all] plays the whole reel.
+   Chapter buttons ([data-t]) jump to their scene and show which one is playing.
+   A new encode goes in a new folder (v2), since the pieces are cached for a year. */
 (function () {
-  var box = document.querySelector('.hero-reel[data-reel]');
-  if (!box) { return; }
-  var frame = box.querySelector('.reel');
-  var done = false;
-  function add() {
-    if (done) { return; }
-    done = true;
-    var id = box.getAttribute('data-reel');
-    var start = parseFloat(box.getAttribute('data-reel-start')) || 0;
-    var end = parseFloat(box.getAttribute('data-reel-end')) || 0;
-    var f = document.createElement('iframe');
-    f.src = 'https://fast.wistia.net/embed/iframe/' + id + '?videoFoam=true' +
-      (start ? '&time=' + start : '');
-      /* Never add autoPlay, silentAutoPlay or muted here (23 Nov 2026, above). */
-    f.title = 'Ande Schurr · Showreel';
-    f.setAttribute('allow', 'autoplay; fullscreen');
-    f.setAttribute('allowfullscreen', '');
-    if (start || end) { f.className = 'wistia_embed'; f.name = 'wistia_embed'; }
-    frame.innerHTML = '';
-    frame.appendChild(f);
-    if (start || end) {
-      /* Wistia's player API for iframes: keep the playhead between the start and end points
-         (data-reel-end, 23 Nov 2026: one moment of the reel, e.g. Piggy). */
-      window._wq = window._wq || [];
-      window._wq.push({ id: id, onReady: function (v) {
-        /* a moment with an end point plays once, then waits at its start for the next press */
-        var skip = function (t) {
-          if (end && t >= end) { v.pause(); v.time(start); }
-          else if (t < start - 0.4) { v.time(start); }
-        };
-        skip(v.time());
-        v.bind('timechange', skip);
-      } });
-      var sc = document.createElement('script');
-      sc.src = 'https://fast.wistia.net/assets/external/E-v1.js';
-      sc.async = true;
-      document.head.appendChild(sc);
-    }
+  var boxes = [].slice.call(document.querySelectorAll('[data-sr]'));
+  if (!boxes.length) { return; }
+  var SRC = '/media/showreel/v1/master.m3u8';
+  var LIB = '/assets/vendor/hls.light.min.js?v=1.7.5';
+  var lib = null;
+  function needLib(v) {
+    return !(/Apple/.test(navigator.vendor || '') && v.canPlayType('application/vnd.apple.mpegurl'));
   }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); add(); }
-    }, { rootMargin: '200px' });
-    io.observe(box);
-  } else { add(); }
+  function loadLib() {
+    if (!lib) {
+      lib = new Promise(function (ok, fail) {
+        if (window.Hls) { ok(window.Hls); return; }
+        var sc = document.createElement('script');
+        sc.src = LIB; sc.async = true;
+        sc.onload = function () { ok(window.Hls); };
+        sc.onerror = fail;
+        document.head.appendChild(sc);
+      });
+    }
+    return lib;
+  }
+  function clock(t) { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
+  boxes.forEach(function (box) {
+    var v = box.querySelector('video'), cover = box.querySelector('.reel-start');
+    if (!v || !cover) { return; }
+    var start = parseFloat(box.getAttribute('data-sr-start')) || 0;
+    var end = parseFloat(box.getAttribute('data-sr-end')) || 0;
+    var chs = [].slice.call(box.querySelectorAll('[data-t]'));
+    var ready = null;
+    if (needLib(v) && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); loadLib(); }
+      }, { rootMargin: '600px' });
+      io.observe(box);
+    }
+    function attach(t) {
+      if (ready) { return ready; }
+      if (!needLib(v)) {
+        v.src = SRC;
+        ready = new Promise(function (ok) {
+          if (v.readyState > 0) { ok(); return; }
+          v.addEventListener('loadedmetadata', function () { ok(); }, { once: true });
+        });
+        return ready;
+      }
+      ready = loadLib().then(function (Hls) {
+        if (Hls && Hls.isSupported()) {
+          var h = new Hls({ startPosition: t, capLevelToPlayerSize: true, abrEwmaDefaultEstimate: 6000000 });
+          h.loadSource(SRC);
+          h.attachMedia(v);
+        } else if (v.canPlayType('application/vnd.apple.mpegurl')) {
+          v.src = SRC;
+        }
+      });
+      return ready;
+    }
+    function go(t, stop) {
+      end = stop;
+      box.classList.add('is-on');
+      v.controls = true;
+      var first = !ready;
+      attach(t).then(function () {
+        if (!first || !needLib(v)) { try { v.currentTime = t; } catch (e) {} }
+        var p = v.play();
+        if (p && p.catch) { p.catch(function () {}); }
+      });
+    }
+    cover.addEventListener('click', function (e) { e.preventDefault(); go(start, end); });
+    chs.forEach(function (b) {
+      b.addEventListener('click', function () { go(parseFloat(b.getAttribute('data-t')) || 0, 0); v.focus(); });
+    });
+    [].forEach.call(box.querySelectorAll('[data-sr-all]'), function (b) {
+      b.addEventListener('click', function (e) { e.preventDefault(); go(0, 0); });
+    });
+    /* scrubbing outside a scene frees the player to run on through the reel */
+    v.addEventListener('seeking', function () {
+      if (end && (v.currentTime > end + 0.5 || v.currentTime < start - 0.5)) { end = 0; }
+    });
+    v.addEventListener('timeupdate', function () {
+      var t = v.currentTime;
+      if (end && t >= end) { v.pause(); v.currentTime = start; return; }
+      var cur = null;
+      chs.forEach(function (b) { if (parseFloat(b.getAttribute('data-t')) <= t + 0.25) { cur = b; } });
+      chs.forEach(function (b) {
+        if (b === cur) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
+      });
+    });
+    chs.forEach(function (b) {
+      var tm = b.querySelector('.tm');
+      if (tm && !tm.textContent) { tm.textContent = clock(parseFloat(b.getAttribute('data-t')) || 0); }
+    });
+  });
 })();
 
-/* One sound at a time: starting one player pauses any other on the page. */
+/* One sound at a time: starting a recording, the showreel or a scene from it pauses any
+   other that is playing. The muted loops (Beta Squad and the like) are left alone. */
 document.addEventListener('play', function (e) {
   var t = e.target;
-  if (!t || t.tagName !== 'AUDIO') { return; }
-  [].forEach.call(document.querySelectorAll('audio'), function (a) { if (a !== t) { a.pause(); } });
+  if (!t || (t.tagName !== 'AUDIO' && t.tagName !== 'VIDEO') || t.muted) { return; }
+  [].forEach.call(document.querySelectorAll('audio, video'), function (a) {
+    if (a !== t && !a.muted && !a.paused) { a.pause(); }
+  });
 }, true);
 
 /* Official trailers ([data-yt]): nothing loads from YouTube until the visitor presses play.
