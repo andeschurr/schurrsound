@@ -146,9 +146,10 @@ PLAN = [
 plan = "\n".join(f'        <div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in PLAN)
 
 def gfig(name, alt, cap):
+    # three even thumbnails; a tap opens the whole picture in the lightbox (Ande 11 Dec 09:28)
     s = f"/img/nature/{name}"
-    return (f'    <figure><img src="{s}-800.jpg" srcset="{s}-800.jpg 800w, {s}-1200.jpg 1200w" '
-            f'sizes="(min-width:900px) 370px, 50vw" width="1200" height="1500" loading="lazy" alt="{alt}">'
+    return (f'    <figure><img src="{s}-800.jpg" data-full="{s}-1200.jpg" '
+            f'sizes="(min-width:960px) 300px, 32vw" width="800" height="1000" loading="lazy" alt="{alt}">'
             f'<figcaption>{cap}</figcaption></figure>')
 
 gal = "\n".join([
@@ -158,7 +159,7 @@ gal = "\n".join([
     gfig("plant-mic-in-tree-bark-v2",
          "A small microphone tucked into a strip of tree bark beside its transmitter in a clear rain bag",
          "A plant mic: a DPA 6061 inside tree bark, its transmitter in a rain bag."),
-    gfig("recorder-rain-cover-foggy-jungle-v2",
+    gfig("recorder-rain-cover-foggy-jungle-v3",
          "A sound bag under a clear rain cover on the floor of a foggy rainforest, crew beyond",
          "Fog in the rainforest, the recorder under its rain cover."),
 ])
