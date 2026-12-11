@@ -147,6 +147,14 @@
     var end = parseFloat(box.getAttribute('data-sr-end')) || 0;
     var chs = [].slice.call(box.querySelectorAll('[data-t]'));
     var ready = null;
+    /* the showreel page opens at a scene from its address, e.g. /showreel?t=79 (Google's key moments) */
+    if (box.hasAttribute('data-sr-deeplink')) {
+      var q = parseFloat((location.search.match(/[?&]t=([0-9.]+)/) || [])[1]);
+      if (q > 0) {
+        start = q;
+        chs.forEach(function (b) { if (Math.abs(parseFloat(b.getAttribute('data-t')) - q) < 1) { b.setAttribute('aria-current', 'true'); } });
+      }
+    }
     if (needLib(v) && 'IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (es) {
         if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); loadLib(); }

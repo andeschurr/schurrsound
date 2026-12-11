@@ -2060,3 +2060,15 @@ body.map nav .loc-list{background:#fff}
 @media(max-width:960px){nav .nav-links li.nav-loc .loc-list .ti{width:18px;height:18px;padding:6px}}
 /* Footer: Borneo on its own line under the six terrains, so the set of six stays whole */
 .foot-brand .where-also{margin-top:2px}
+
+/* The showreel's own page (/showreel, 11 Dec 2026): the reel first, so Google lists it as a video */
+.srp-top{padding-top:clamp(40px,6vw,88px)}
+.srp-top h1{font-family:var(--hx-serif,'Cormorant Garamond',Georgia,serif);font-weight:500;font-size:clamp(42px,6.2vw,88px);line-height:1;letter-spacing:-.01em;color:#fff;margin:0 0 14px}
+.srp-lead{font-size:var(--fs-lead);line-height:1.5;color:#e6e0cc;max-width:52ch;margin:0 0 clamp(24px,3.4vw,40px)}
+.srp-two{display:grid;gap:28px clamp(28px,4vw,64px);margin:clamp(20px,3vw,36px) 0 clamp(36px,5vw,56px)}
+@media(min-width:800px){.srp-two{grid-template-columns:1fr 1fr}}
+.srp-two > div{border-top:2px solid var(--gold);padding-top:14px}
+.srp-meta{font-size:14px;color:var(--grey);margin:0 0 6px}
+.srp-two h3{font-family:var(--hx-serif,'Cormorant Garamond',Georgia,serif);font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1;margin:0 0 8px}
+.srp-two h3 a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold)}
+.srp-two h3 a:hover{color:var(--gold)}
