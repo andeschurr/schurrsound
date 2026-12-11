@@ -2092,3 +2092,13 @@ body.map nav .loc-list{background:#fff}
 .ns-thanks-links{display:flex;flex-wrap:wrap;gap:6px 18px}
 .ns-thanks-links a{font-weight:600;color:var(--green);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 .ns-thanks-links a:hover{color:var(--gold)}
+
+/* Map page, 11 Dec 2026 (Ande: "the map is so cool", make it bigger): the map runs the full width on every
+   screen and the list follows below it, two columns of cards on wide screens. A pin scrolls the page to its card. */
+body.map .cols{grid-template-columns:1fr !important;gap:26px}
+body.map .col-list{max-height:none;overflow:visible;padding-right:0}
+body.map .listhead{position:static;background:none}
+@media(min-width:900px){body.map .col-list ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;align-items:start}}
+body.map li.flash{box-shadow:0 0 0 3px var(--gold);transition:box-shadow .3s}
+/* the map as big as the screen allows: never taller than the window, so the whole map shows at once */
+@media(min-width:701px){body.map .col-map{max-width:calc((100vh - 150px) * 1.62);width:100%;margin-inline:auto}}
