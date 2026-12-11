@@ -10,8 +10,8 @@
 
 # Regional credits, for pasting into email. /singapore is already the landing
 # page alias, so the PDF gets its own spoken-friendly path.
-/singapore-credits  /assets/Ande_Schurr_Singapore_SEAsia.pdf  302
-/sea-credits        /assets/Ande_Schurr_Singapore_SEAsia.pdf  302
+/singapore-credits  /credits.pdf  301
+/sea-credits        /credits.pdf  301
 
 # Legacy short paths
 /archive    /wild-track/archive     301
@@ -42,3 +42,6 @@
 /2017/*  /notes/  301
 /2018/*  /notes/  301
 /2019/*  /notes/  301
+
+# 11 Dec 2026: the Singapore and Southeast Asia sheet is folded into the one credits PDF.
+/assets/Ande_Schurr_Singapore_SEAsia.pdf  /credits.pdf  301
