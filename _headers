@@ -28,3 +28,7 @@
 
 /assets/Ande_Schurr_Press_Kit.pdf
   Link: <https://schurrsound.com/assets/Ande_Schurr_Press_Kit.pdf>; rel="canonical"
+
+/wild-track/ep2-email.html
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
