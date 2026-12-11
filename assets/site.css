@@ -1758,6 +1758,12 @@ body.map .nav-links li.nav-loc a{color:var(--green)}
 /* LIV Golf: the series on the live broadcast page */
 .lv-media{margin-top:clamp(26px,4vw,48px);max-width:860px}
 .lv-media .cr-reel{margin-bottom:8px}
+/* LIV photos (11 Dec 2026): the green and the crew in the rain, one row on wide screens at equal height (4:3 beside 9:16). */
+.lv-photos{display:grid;gap:clamp(16px,2vw,24px);margin-top:clamp(22px,3vw,34px)}
+.lv-photos figure{margin:0}
+.lv-photos img{display:block;width:100%;height:auto;border-radius:3px}
+.lv-photos figcaption{font-size:var(--fs-label);line-height:1.45;color:#6b685c;font-style:italic;margin-top:9px}
+@media(min-width:640px){.lv-photos{grid-template-columns:minmax(0,2.37fr) minmax(0,1fr);align-items:start}}
 
 /* Production map (23 Nov 2026): the map straight under the title, layers and filters on one tidy
    line above it, titles that light up as the sweep passes. Pins with one source are no longer marked. */
