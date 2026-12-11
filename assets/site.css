@@ -2072,3 +2072,18 @@ body.map nav .loc-list{background:#fff}
 .srp-two h3{font-family:var(--hx-serif,'Cormorant Garamond',Georgia,serif);font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1;margin:0 0 8px}
 .srp-two h3 a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold)}
 .srp-two h3 a:hover{color:var(--gold)}
+
+/* Borneo page: thanks to Cede Prudente and Brad Dillon ACS (Ande 11 Dec 2026) */
+.ns-thanks{padding:0 0 clamp(48px,7vw,88px)}
+.ns-thanks-box{border:1px solid var(--gold);border-radius:4px;background:var(--cream);padding:clamp(24px,4vw,44px)}
+.ns-thanks-box h2{font-family:var(--ns-serif);font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1.05;color:var(--green);margin:0 0 8px}
+.ns-thanks-lead{font-family:var(--ns-serif);font-style:italic;font-size:clamp(20px,2vw,24px);line-height:1.35;color:var(--ink);max-width:46ch;margin:0 0 clamp(20px,3vw,30px)}
+.ns-thanks-two{display:grid;gap:26px clamp(28px,4vw,56px)}
+@media(min-width:800px){.ns-thanks-two{grid-template-columns:1fr 1fr}}
+.ns-thanks-two > div{border-top:2px solid var(--gold);padding-top:14px}
+.ns-thanks-two h3{font-family:var(--ns-serif);font-weight:600;font-size:var(--fs-h3);line-height:1.15;color:var(--green);margin:0}
+.ns-thanks-role{font-size:14px;color:var(--grey);margin:2px 0 10px}
+.ns-thanks-two p{font-size:var(--fs-body);line-height:var(--lh-body);margin:0 0 10px}
+.ns-thanks-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.ns-thanks-links a{font-weight:600;color:var(--green);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+.ns-thanks-links a:hover{color:var(--gold)}

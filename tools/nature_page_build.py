@@ -165,6 +165,7 @@ gal = "\n".join([
 
 faq = "\n".join(f'      <details class="fold"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)
 
+CEDE_LINKS = ''
 main = f"""<main class="ns">
   <header class="ns-hero">
     <picture>
@@ -254,6 +255,29 @@ main = f"""<main class="ns">
     </div>
     <div class="ns-gal">
 {gal}
+    </div>
+  </section>
+
+  <section class="ns-thanks" aria-labelledby="ns-thanks-h">
+    <div class="ns-wrap">
+      <div class="ns-thanks-box">
+        <h2 id="ns-thanks-h">With thanks.</h2>
+        <p class="ns-thanks-lead">Two generous people showed me this forest. For a bigger project in Borneo, they are who I would call.</p>
+        <div class="ns-thanks-two">
+          <div>
+            <h3>Cede Prudente</h3>
+            <p class="ns-thanks-role">Wildlife photographer and producer, Sabah</p>
+            <p>Cede has photographed Borneo&rsquo;s wildlife for more than thirty years. He pointed me to Danum Valley and put me in touch with the lodge. For wildlife photography, or for producing and fixing a shoot in Sabah, call Cede.</p>
+            {CEDE_LINKS}
+          </div>
+          <div>
+            <h3>Brad Dillon ACS</h3>
+            <p class="ns-thanks-role">Director of photography, Most Wanted Pictures</p>
+            <p>Brad, a good friend and a cinematographer I work with, introduced me to Cede. For cinematography on a larger nature project, Brad is the one to call.</p>
+            <p class="ns-thanks-links"><a href="https://mostwantedpix.tv" rel="noopener">Most Wanted Pictures</a><a href="https://www.linkedin.com/in/braddillonacs/" rel="noopener">LinkedIn</a></p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
