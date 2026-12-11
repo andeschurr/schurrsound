@@ -95,6 +95,7 @@ head += ('<script type="application/ld+json">\n' + json.dumps(ld, indent=2, ensu
          '\n</script>\n</head>\n<body>\n\n')
 
 nav = src[src.find('<nav>'):src.find('</nav>') + len('</nav>')]
+nav = nav.replace('<a href="/nature-sound-recording-borneo">', '<a href="/nature-sound-recording-borneo" aria-current="page">', 1)
 
 PHASES = [
     ("dawn", "5am", "Dawn chorus", "5 to 7am",

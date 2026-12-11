@@ -2037,3 +2037,24 @@ body.map .stage-off:hover{color:var(--green)}
 .ns-faq{padding:0 0 clamp(56px,8vw,96px)}
 .ns-faq .ns-h2{color:var(--green)}
 .ns-faq details.fold p{margin:10px 0 6px 1.3em;font-size:var(--fs-body);line-height:var(--lh-body)}
+
+/* Nature recording in Borneo sits under Difficult locations in the menu, with its orangutan
+   (Ande 11 Dec 2026, "make it seamless"). Desktop: opens under the link on hover or focus, like
+   Series. Phone: a second row under Difficult locations, in the same form. */
+nav .nav-links li.nav-loc{position:relative}
+nav .loc-list{display:none;position:absolute;top:100%;left:-16px;min-width:330px;margin:0;padding:8px 0;list-style:none;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 28px rgba(30,58,47,.12);z-index:40}
+nav .loc-list::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+nav .nav-links li.nav-loc:hover .loc-list,nav .nav-links li.nav-loc:focus-within .loc-list{display:block}
+nav .loc-list li{margin:0;border:0}
+nav .nav-links li.nav-loc .loc-list a{display:grid;grid-template-columns:auto 1fr;gap:1px 12px;align-items:center;padding:10px 16px;border-bottom:0;white-space:normal}
+nav .nav-links li.nav-loc .loc-list .ti{grid-row:1 / span 2;width:20px;height:20px;padding:6px}
+nav .nav-links li.nav-loc .loc-list small{display:block;grid-column:2;font-weight:400;font-size:12.5px;color:var(--grey);letter-spacing:.01em}
+nav .nav-links li.nav-loc .loc-list a:hover,nav .nav-links li.nav-loc .loc-list a[aria-current="page"]{background:#f6f2e6}
+@media(max-width:960px){
+  nav .loc-list,nav .nav-links li.nav-loc:hover .loc-list,nav .nav-links li.nav-loc:focus-within .loc-list{display:block;position:static;min-width:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;background:none}
+  nav .loc-list::before{display:none}
+  nav .nav-links li.nav-loc .loc-list a{padding:8px 2px}
+  nav .nav-links li.nav-loc .loc-list .ti{width:30px;height:30px;padding:6px}
+  nav .nav-links li.nav-loc .loc-list a:hover,nav .nav-links li.nav-loc .loc-list a[aria-current="page"]{background:none}
+}
+body.map nav .loc-list{background:#fff}
