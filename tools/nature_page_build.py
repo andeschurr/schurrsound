@@ -25,7 +25,7 @@ FAQ = [
      "We are in place before first light."),
     ("What do you deliver?",
      "WAV files in 32-bit float, up to 192 kHz, in stereo and ambisonic. Every file on a drive, "
-     "with named selects and a log within a week."),
+     "with named selects and a log on the day, or the day after."),
     ("Can you record above 20 kHz?",
      "Yes: Sennheiser microphones to 50 kHz, recorded at 192 kHz. The extra top end matters in post: slow a call down or drop it an octave, and it stays crisp instead of going dull. That is how insects, frogs and birds become creature voices and new textures."),
     ("How many days do we need?",
@@ -123,7 +123,7 @@ HOW = [
     ("High frequency", "Sennheiser to 50 kHz."),
     ("Stereo and ambisonic", "An ambisonic microphone as well as stereo, for games and immersive mixes."),
     ("Live", "A headphone feed each, and a listen-back every evening. Bring your demo."),
-    ("Home", "Every file on a drive; named selects and a log within a week."),
+    ("Home", "Every file on a drive; named selects and a log on the day, or the day after."),
 ]
 how = "\n".join(f'        <li><h3>{h}</h3><p>{p}</p></li>' for h, p in HOW)
 
