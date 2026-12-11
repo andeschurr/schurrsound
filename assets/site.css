@@ -2047,14 +2047,16 @@ nav .loc-list::before{content:"";position:absolute;left:0;right:0;top:-12px;heig
 nav .nav-links li.nav-loc:hover .loc-list,nav .nav-links li.nav-loc:focus-within .loc-list{display:block}
 nav .loc-list li{margin:0;border:0}
 nav .nav-links li.nav-loc .loc-list a{display:grid;grid-template-columns:auto 1fr;gap:1px 12px;align-items:center;padding:10px 16px;border-bottom:0;white-space:normal}
-nav .nav-links li.nav-loc .loc-list .ti{grid-row:1 / span 2;width:20px;height:20px;padding:6px}
+nav .nav-links li.nav-loc .loc-list .ti{grid-row:1 / span 2;width:14px;height:14px;padding:5px}
 nav .nav-links li.nav-loc .loc-list small{display:block;grid-column:2;font-weight:400;font-size:12.5px;color:var(--grey);letter-spacing:.01em}
 nav .nav-links li.nav-loc .loc-list a:hover,nav .nav-links li.nav-loc .loc-list a[aria-current="page"]{background:#f6f2e6}
 @media(max-width:960px){
   nav .loc-list,nav .nav-links li.nav-loc:hover .loc-list,nav .nav-links li.nav-loc:focus-within .loc-list{display:block;position:static;min-width:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;background:none}
   nav .loc-list::before{display:none}
   nav .nav-links li.nav-loc .loc-list a{padding:8px 2px}
-  nav .nav-links li.nav-loc .loc-list .ti{width:30px;height:30px;padding:6px}
   nav .nav-links li.nav-loc .loc-list a:hover,nav .nav-links li.nav-loc .loc-list a[aria-current="page"]{background:none}
 }
 body.map nav .loc-list{background:#fff}
+@media(max-width:960px){nav .nav-links li.nav-loc .loc-list .ti{width:18px;height:18px;padding:6px}}
+/* Footer: Borneo on its own line under the six terrains, so the set of six stays whole */
+.foot-brand .where-also{margin-top:2px}
