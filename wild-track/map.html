@@ -122,17 +122,32 @@
 <p class="map-sum"><strong>22 productions</strong>: 19 shooting, 3 in pre-production. Australia 14, New Zealand 3, Malaysia 2, Thailand 1, Indonesia 1, Vietnam 1. Checked 6 December 2026.</p>
 <!--/gen:sum-->
 
-  <section class="map-join" id="radar" data-pending aria-labelledby="map-join-h">
+  <section class="map-join" id="radar" aria-labelledby="map-join-h">
     <h2 id="map-join-h">Get the radar by email.</h2>
     <p>One short email on a Monday, and only when the map has changed: what started, what wrapped. No newsletter, no photos of me. Unsubscribe in one click, every time.</p>
-    <form class="map-join-form" onsubmit="return false">
+    <form class="map-join-form" id="radar-form" action="https://assets.mailerlite.com/jsonp/2499136/forms/206531088033514684/subscribe" method="post">
       <label for="radar-email">Email</label>
-      <input id="radar-email" type="email" placeholder="you@production.com" autocomplete="email">
+      <input id="radar-email" name="fields[email]" type="email" required placeholder="you@production.com" autocomplete="email">
+      <input type="hidden" name="ml-submit" value="1">
+      <input type="hidden" name="anticsrf" value="true">
       <button type="submit" class="btn btn-green">Sign me up</button>
     </form>
-    <p class="map-join-note">Preview only: this box is not connected to a mailing list yet, and it is hidden on the live site until it is.</p>
+    <p class="map-join-note" id="radar-msg" aria-live="polite">You&rsquo;ll get one email to confirm. Nothing else until the map changes.</p>
   </section>
-  <script>(function(){var j=document.getElementById('radar');if(j&&j.hasAttribute('data-pending')&&!/(\.pages\.dev|localhost)$/.test(location.hostname))j.remove();})();</script>
+  <script>(function(){
+    /* The Radar: MailerLite form "The Radar signup", group "The Radar", double opt-in (11 Dec 2026). */
+    var f=document.getElementById('radar-form'), m=document.getElementById('radar-msg');
+    if(!f||!window.fetch) return;
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var b=f.querySelector('button'); b.disabled=true; b.textContent='Sending\u2026';
+      fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json().catch(function(){return {success:r.ok};});})
+      .then(function(d){
+        if(d&&d.success){ f.hidden=true; m.textContent='Thank you. Check your inbox for one email to confirm, then you\u2019re on the radar.'; }
+        else { b.disabled=false; b.textContent='Sign me up'; m.textContent='That didn\u2019t go through. Check the address, or email ande@schurrsound.com and I\u2019ll add you.'; }
+      }).catch(function(){ b.disabled=false; b.textContent='Sign me up'; m.textContent='That didn\u2019t go through. Email ande@schurrsound.com and I\u2019ll add you.'; });
+    });
+  })();</script>
 
   <section class="map-faq" aria-labelledby="map-faq-h">
     <h2 id="map-faq-h">Quick answers</h2>
