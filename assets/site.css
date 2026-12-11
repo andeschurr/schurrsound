@@ -2103,3 +2103,10 @@ body.map li.flash{box-shadow:0 0 0 3px var(--gold);transition:box-shadow .3s}
 /* the map as big as the screen allows: never taller than the window, so the whole map shows at once */
 @media(min-width:701px){body.map .col-map{max-width:calc((100vh - 150px) * 1.62);width:100%;margin-inline:auto}}
 html.embedded body.map .map-join{display:none}
+/* Credits: a visible way into each credit's write-up (Ande 11 Dec 2026) */
+.hx-credlist .cr-story{display:block;width:fit-content;margin-top:10px;font-family:var(--hx-sans,inherit);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.hx-credlist .cr-story::after{content:" \203A"}
+.hx-credlist .cr-story:hover,.hx-credlist .cr-story:focus-visible{color:#7a6629}
+/* Wild Track issue page: the radar note sits on the dark map band (11 Dec 2026) */
+.hx-region .hx-note{color:#d8d1bb;margin-top:22px}
+.hx-region .hx-note a{color:#f0ead8}
