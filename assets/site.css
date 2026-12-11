@@ -2102,3 +2102,4 @@ body.map .listhead{position:static;background:none}
 body.map li.flash{box-shadow:0 0 0 3px var(--gold);transition:box-shadow .3s}
 /* the map as big as the screen allows: never taller than the window, so the whole map shows at once */
 @media(min-width:701px){body.map .col-map{max-width:calc((100vh - 150px) * 1.62);width:100%;margin-inline:auto}}
+html.embedded body.map .map-join{display:none}
