@@ -165,7 +165,7 @@ gal = "\n".join([
 
 faq = "\n".join(f'      <details class="fold"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ)
 
-CEDE_LINKS = ''
+CEDE_LINKS = '<p class="ns-thanks-links"><a href="https://www.instagram.com/cede_prudente_borneo/" rel="noopener">Instagram</a></p>'
 main = f"""<main class="ns">
   <header class="ns-hero">
     <picture>
