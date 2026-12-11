@@ -173,7 +173,7 @@ main = f"""<main class="ns">
       <source media="(max-width:640px)" srcset="/img/nature/rainforest-footbridge-ambisonic-mic-tall-800.jpg 800w, /img/nature/rainforest-footbridge-ambisonic-mic-tall-1200.jpg 1200w" sizes="100vw" width="1200" height="1500">
       <img src="/img/nature/rainforest-footbridge-ambisonic-mic-1400.jpg" srcset="/img/nature/rainforest-footbridge-ambisonic-mic-1400.jpg 1400w, /img/nature/rainforest-footbridge-ambisonic-mic-2400.jpg 2400w" sizes="100vw" width="2400" height="1000" fetchpriority="high" alt="{HERO_ALT}">
     </picture>
-    <p class="ns-cap">My ambisonic mic on a rainforest footbridge. <em>Lord of the Flies</em>, Langkawi.</p>
+    <p class="ns-cap">My ambisonic mic on a rainforest footbridge.</p>
     <div class="ns-hero-in">
       <p class="ns-for">Nature sound recording in Borneo</p>
       <h1>Recording the orangutan&rsquo;s jungle.</h1>
