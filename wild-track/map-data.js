@@ -32,7 +32,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 (function(){
-var UPDATED = "6 December 2026";
+var UPDATED = "13 December 2026";
 
 var DATA = [
   {
@@ -47,7 +47,7 @@ var DATA = [
       {name:"TV Blackbox", url:"https://tvblackbox.com.au/page/2026/10/23/netflix-takes-feral-to-queensland-with-international-star-cast/"},
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/netflixs-feral-queensland-michelle-dockery-jessica-gunning-philippa-northeast-41802/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Deadlocked", kind:"Feature · Amazon MGM Studios",
@@ -61,7 +61,7 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/jamie-foxx-deadlocked-victoria-40945/"},
       {name:"AAP", url:"https://www.illawarramercury.com.au/story/9373058/jamie-foxx-brings-hollywood-action-to-australia/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Lenni", kind:"Series · Apple TV",
@@ -75,7 +75,7 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/toni-collette-apple-tv-lenni-norwegian-format-42266/"},
       {name:"TheWrap", url:"https://www.thewrap.com/creative-content/tv-shows/toni-collette-apple-tv-dark-comedy-lenni/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Bluefly", kind:"Feature · Highland Film Group",
@@ -89,7 +89,7 @@ var DATA = [
       {name:"Screen Daily", url:"https://www.screendaily.com/news/amazon-mgm-studios-buys-major-territories-on-bluefly-with-russell-crowe-priyanka-chopra-jonas/5222267.article"},
       {name:"IF Magazine", url:"https://if.com.au/nimrod-antals-bluefly-sets-course-for-the-gold-coast-with-russell-crowe-priyanka-chopra-jonas/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Slander", kind:"Series · Stan",
@@ -102,7 +102,7 @@ var DATA = [
       {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/new-jamie-foxx-action-film-locks-in-victoria/"},
       {name:"IF Magazine", url:"https://if.com.au/stan-reboots-mcleods-daughters-orders-slander-stuck-up-stupid/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"2 Moons", kind:"Feature · Co-Curious",
@@ -115,7 +115,7 @@ var DATA = [
       {name:"IF Magazine", url:"https://if.com.au/fayssal-bazzi-nicoletta-dimas-nicole-nabout-bask-under-the-glow-of-neil-sharmas-2-moons-in-parramatta/"},
       {name:"Cinema Australia", url:"https://cinemaaustralia.com.au/2026/11/19/neil-sharmas-2-moons-begins-production-in-parramatta/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Plague", kind:"Feature · Dingo Pictures",
@@ -127,7 +127,7 @@ var DATA = [
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/ronnie-minder-rolls-camera-on-apocalyptic-thriller-plague/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Rural Crime Unit", kind:"Series · ABC",
@@ -167,7 +167,7 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/billie-walker-netflix-filming-43057/"},
       {name:"TV Blackbox", url:"https://tvblackbox.com.au/page/2026/12/01/netflix-begins-filming-australian-crime-drama-billie-walker/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"John Bailey: The Enemy Within", kind:"Series · ABC",
@@ -193,21 +193,19 @@ var DATA = [
       {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/bound-australia-korea-co-production-43185/"},
       {name:"Minister for the Arts", url:"https://minister.infrastructure.gov.au/burke/media-release/australiakorea-co-production-unites-fright-audiences"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
-    title:"McLeod's Daughters", kind:"Series · Stan",
-    city:"Regional Victoria", country:"Australia", region:"ANZ",
+    title:"Stranded With You", kind:"Feature · Jaggi Entertainment",
+    city:"Brisbane", country:"Australia", region:"ANZ",
     service:"",
-    status:"prep",
-    note:"A new chapter of the Australian drama as a Stan Original, from Werner Film Productions, part of BBC Studios. Announced on 29 October 2026 to film almost entirely in regional Victoria. No town, cast or start date published yet.",
-    lat:-36.90, lng:144.60,
+    status:"shooting",
+    note:"Romantic comedy directed by Hayley MacFarlane, with Abigail Cowen and Ryan Bown, produced by Steve Jaggi and Kyle Lema for Jaggi Entertainment with support from Screen Queensland. IF Magazine reported on 9 December 2026 that production was underway on location in Brisbane and along Queensland's south-east coast throughout December. No exact wrap date published.",
+    lat:-27.47, lng:153.03,
     sources:[
-      {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/giddy-up-mcleods-daughters-to-film-in-regional-victoria/"},
-      {name:"Mediaweek", url:"https://www.mediaweek.com.au/stan-s-mcleod-s-daughters-revival-heads-to-victoria"},
-      {name:"Variety Australia", url:"https://au.variety.com/2026/tv/news/mcleods-daughters-revival-to-film-in-regional-victoria-42108/"}
+      {name:"IF Magazine", url:"https://if.com.au/hayley-macfarlanes-stranded-with-you-strides-into-brisbane-with-abigail-cowen-ryan-bown/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Don't Look", kind:"Feature · Pathline Pictures / Bronte Studios",
@@ -219,7 +217,7 @@ var DATA = [
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/from-below-becomes-dont-look-with-kiah-roache-turner-set-to-direct/"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Spaceship Earth", kind:"Pilot · Disney+",
@@ -231,7 +229,7 @@ var DATA = [
     sources:[
       {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/regional-wrap-auckland-ik2mq"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"Māui & Elvis", kind:"Series · Whakaata Māori / APTN",
@@ -245,19 +243,32 @@ var DATA = [
       {name:"Whakaata Māori", url:"https://www.whakaatamaori.co.nz/media-releases/maui-elvis-brings-maori-and-metis-cree-indigenous-storytellers-together-in-new-international-co-production"},
       {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/boost-for-canterburys-screen-industry"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
-    title:"Chan", kind:"Series · Kevin & Co",
+    title:"Chan", kind:"Series · Three",
     city:"Auckland", country:"New Zealand", region:"ANZ",
     service:"",
     status:"shooting",
-    note:"Television series from Kevin & Co. The Screen Guild's Auckland wrap of 23 September 2026 has it due to shoot in Auckland during November and December. No wrap date published.",
+    note:"Six-part mystery drama from New Zealand's Kevin & Co and Australia's Easy Tiger, in association with Sphere Media, for Three and ThreeNow, with Courtney Eaton, Chris Pang, Diana Lin and Patrick Gallagher. Advanced Television reported on 2 December 2026 that production had commenced, with the series shooting in Auckland and Toronto; the Screen Guild had it due to shoot in Auckland in November and December. No wrap date published.",
     lat:-36.85, lng:174.76,
     sources:[
+      {name:"Advanced Television", url:"https://www.advanced-television.com/2026/12/02/chan-starts-production-in-new-zealand/"},
       {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/regional-wrap-auckland-ik2mq"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
+  },
+  {
+    title:"Wellington Paranormal season 5", kind:"Series · Three",
+    city:"Wellington", country:"New Zealand", region:"ANZ",
+    service:"",
+    status:"shooting",
+    note:"Fifth season of the series. The Screen Guild's Wellington wrap of 11 December 2026 said it was shooting, with a second block scheduled for January and February 2027. No wrap date published.",
+    lat:-41.29, lng:174.78,
+    sources:[
+      {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/wellington-wrap-3"}
+    ],
+    checked:"2026-12-13"
   },
   {
     title:"Pendekar (Warrior)", kind:"Feature · Asia Media Alliance / Nation Pictures",
@@ -269,7 +280,7 @@ var DATA = [
     sources:[
       {name:"Screen Daily", url:"https://www.screendaily.com/news/pendekar-warrior-starring-the-raids-iko-uwais-begins-malaysia-shoot/5222243.article"}
     ],
-    checked:"2026-12-06"
+    checked:"2026-12-13"
   },
   {
     title:"The Day We Start Again", kind:"Feature · Lomo Pictures",
