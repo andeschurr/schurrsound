@@ -32,7 +32,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 (function(){
-var UPDATED = "13 December 2026";
+var UPDATED = "17 December 2026";
 
 var DATA = [
   {
@@ -54,14 +54,14 @@ var DATA = [
     city:"Melbourne", country:"Australia", region:"ANZ",
     service:"",
     status:"shooting",
-    note:"Jamie Foxx hostage thriller with Sasha Calle, KiKi Layne and Luke Hemsworth, directed by Nikhil Bhat. Cameras rolled in early October across the CBD, Docklands, Port Melbourne and Docklands Studios, with Melbourne doubling for New York. VicScreen said on 22 October 2026 that filming was underway. No wrap date published.",
+    note:"Jamie Foxx hostage thriller with Sasha Calle, KiKi Layne and Luke Hemsworth, directed by Nikhil Bhat. Cameras rolled in early October across the CBD, Docklands, Port Melbourne and Docklands Studios, with Melbourne doubling for New York. VicScreen said on 10 December 2026 that the production was still filming large action sequences at Docklands. No wrap date published.",
     lat:-37.815, lng:144.94,
     sources:[
-      {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/new-jamie-foxx-action-film-locks-in-victoria/"},
+      {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/victorian-made-blockbusters-deadlocked-and-mr-irrelevant-showcase-the-states-world-class-production-capability/"},
       {name:"Variety Australia", url:"https://au.variety.com/2026/film/news/jamie-foxx-deadlocked-victoria-40945/"},
       {name:"AAP", url:"https://www.illawarramercury.com.au/story/9373058/jamie-foxx-brings-hollywood-action-to-australia/"}
     ],
-    checked:"2026-12-13"
+    checked:"2026-12-17"
   },
   {
     title:"Lenni", kind:"Series · Apple TV",
@@ -99,7 +99,7 @@ var DATA = [
     note:"Legal drama created by Rachel Griffiths and Marieke Hardy, from Blackfella Films, with Griffiths, Jessica De Gouw and Roxie Mohebbi. IF Magazine reported on 18 September 2026 that production would begin in Melbourne soon, and VicScreen listed it as currently filming on 22 October. No wrap date published.",
     lat:-37.80, lng:144.97,
     sources:[
-      {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/new-jamie-foxx-action-film-locks-in-victoria/"},
+      {name:"VicScreen", url:"https://vicscreen.vic.gov.au/news/victorian-made-blockbusters-deadlocked-and-mr-irrelevant-showcase-the-states-world-class-production-capability/"},
       {name:"IF Magazine", url:"https://if.com.au/stan-reboots-mcleods-daughters-orders-slander-stuck-up-stupid/"}
     ],
     checked:"2026-12-13"
@@ -216,32 +216,6 @@ var DATA = [
     lat:-31.50, lng:143.50,
     sources:[
       {name:"IF Magazine", url:"https://if.com.au/from-below-becomes-dont-look-with-kiah-roache-turner-set-to-direct/"}
-    ],
-    checked:"2026-12-13"
-  },
-  {
-    title:"Spaceship Earth", kind:"Pilot · Disney+",
-    city:"Kumeu, Auckland", country:"New Zealand", region:"ANZ",
-    service:"",
-    status:"shooting",
-    note:"Disney's Spaceship Earth was booking crew when the Screen Guild's Auckland wrap of 23 September 2026 had it due to film at KFS (Kumeu Film Studios) in Auckland during November and December 2026. No start or wrap confirmed since.",
-    lat:-36.78, lng:174.56,
-    sources:[
-      {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/regional-wrap-auckland-ik2mq"}
-    ],
-    checked:"2026-12-13"
-  },
-  {
-    title:"Māui & Elvis", kind:"Series · Whakaata Māori / APTN",
-    city:"Canterbury (Christchurch)", country:"New Zealand", region:"ANZ",
-    service:"",
-    status:"shooting",
-    note:"Sci-fi adventure comedy series for children and families, a Māori and Métis/Cree co-production from Whitebait Media and Canada's Mosaic Entertainment, with at least 30 percent of the dialogue in te reo Māori. Screen CanterburyNZ, whose production grant backs it, said on 28 October 2026 that it was set to begin production at the University of Canterbury's Kōawa Studios in Christchurch, and the Screen Guild has it filming in November and December. Set mainly in the South Island, with scenes in Vancouver.",
-    lat:-43.53, lng:172.64,
-    sources:[
-      {name:"Screen CanterburyNZ", url:"https://www.christchurchnz.com/about/news/Production-Grant-renewed"},
-      {name:"Whakaata Māori", url:"https://www.whakaatamaori.co.nz/media-releases/maui-elvis-brings-maori-and-metis-cree-indigenous-storytellers-together-in-new-international-co-production"},
-      {name:"NZ Screen Guild", url:"https://www.screenguild.co.nz/news/articles/boost-for-canterburys-screen-industry"}
     ],
     checked:"2026-12-13"
   },
